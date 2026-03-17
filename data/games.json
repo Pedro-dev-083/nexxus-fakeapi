@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "name": "Games Item 1",
+    "category": "games",
+    "description": "Produto 1 da categoria Games",
+    "price": 41.63,
+    "stock": 199,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/games-1/600/400"
+  },
+  {
+    "id": 2,
+    "name": "Games Item 2",
+    "category": "games",
+    "description": "Produto 2 da categoria Games",
+    "price": 43.36,
+    "stock": 198,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/games-2/600/400"
+  },
+  {
+    "id": 3,
+    "name": "Games Item 3",
+    "category": "games",
+    "description": "Produto 3 da categoria Games",
+    "price": 45.09,
+    "stock": 197,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/games-3/600/400"
+  },
+  {
+    "id": 4,
+    "name": "Games Item 4",
+    "category": "games",
+    "description": "Produto 4 da categoria Games",
+    "price": 46.82,
+    "stock": 196,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/games-4/600/400"
+  },
+  {
+    "id": 5,
+    "name": "Games Item 5",
+    "category": "games",
+    "description": "Produto 5 da categoria Games",
+    "price": 48.55,
+    "stock": 195,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/games-5/600/400"
+  },
+  {
+    "id": 6,
+    "name": "Games Item 6",
+    "category": "games",
+    "description": "Produto 6 da categoria Games",
+    "price": 50.28,
+    "stock": 194,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/games-6/600/400"
+  },
+  {
+    "id": 7,
+    "name": "Games Item 7",
+    "category": "games",
+    "description": "Produto 7 da categoria Games",
+    "price": 52.01,
+    "stock": 193,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/games-7/600/400"
+  },
+  {
+    "id": 8,
+    "name": "Games Item 8",
+    "category": "games",
+    "description": "Produto 8 da categoria Games",
+    "price": 53.74,
+    "stock": 192,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/games-8/600/400"
+  },
+  {
+    "id": 9,
+    "name": "Games Item 9",
+    "category": "games",
+    "description": "Produto 9 da categoria Games",
+    "price": 55.47,
+    "stock": 191,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/games-9/600/400"
+  },
+  {
+    "id": 10,
+    "name": "Games Item 10",
+    "category": "games",
+    "description": "Produto 10 da categoria Games",
+    "price": 57.2,
+    "stock": 190,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/games-10/600/400"
+  },
+  {
+    "id": 11,
+    "name": "Games Item 11",
+    "category": "games",
+    "description": "Produto 11 da categoria Games",
+    "price": 58.93,
+    "stock": 189,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/games-11/600/400"
+  },
+  {
+    "id": 12,
+    "name": "Games Item 12",
+    "category": "games",
+    "description": "Produto 12 da categoria Games",
+    "price": 60.66,
+    "stock": 188,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/games-12/600/400"
+  },
+  {
+    "id": 13,
+    "name": "Games Item 13",
+    "category": "games",
+    "description": "Produto 13 da categoria Games",
+    "price": 62.39,
+    "stock": 187,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/games-13/600/400"
+  },
+  {
+    "id": 14,
+    "name": "Games Item 14",
+    "category": "games",
+    "description": "Produto 14 da categoria Games",
+    "price": 64.12,
+    "stock": 186,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/games-14/600/400"
+  },
+  {
+    "id": 15,
+    "name": "Games Item 15",
+    "category": "games",
+    "description": "Produto 15 da categoria Games",
+    "price": 65.85,
+    "stock": 185,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/games-15/600/400"
+  },
+  {
+    "id": 16,
+    "name": "Games Item 16",
+    "category": "games",
+    "description": "Produto 16 da categoria Games",
+    "price": 67.58,
+    "stock": 184,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/games-16/600/400"
+  },
+  {
+    "id": 17,
+    "name": "Games Item 17",
+    "category": "games",
+    "description": "Produto 17 da categoria Games",
+    "price": 69.31,
+    "stock": 183,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/games-17/600/400"
+  },
+  {
+    "id": 18,
+    "name": "Games Item 18",
+    "category": "games",
+    "description": "Produto 18 da categoria Games",
+    "price": 71.04,
+    "stock": 182,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/games-18/600/400"
+  },
+  {
+    "id": 19,
+    "name": "Games Item 19",
+    "category": "games",
+    "description": "Produto 19 da categoria Games",
+    "price": 72.77,
+    "stock": 181,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/games-19/600/400"
+  },
+  {
+    "id": 20,
+    "name": "Games Item 20",
+    "category": "games",
+    "description": "Produto 20 da categoria Games",
+    "price": 74.5,
+    "stock": 180,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/games-20/600/400"
+  },
+  {
+    "id": 21,
+    "name": "Games Item 21",
+    "category": "games",
+    "description": "Produto 21 da categoria Games",
+    "price": 76.23,
+    "stock": 179,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/games-21/600/400"
+  },
+  {
+    "id": 22,
+    "name": "Games Item 22",
+    "category": "games",
+    "description": "Produto 22 da categoria Games",
+    "price": 77.96,
+    "stock": 178,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/games-22/600/400"
+  },
+  {
+    "id": 23,
+    "name": "Games Item 23",
+    "category": "games",
+    "description": "Produto 23 da categoria Games",
+    "price": 79.69,
+    "stock": 177,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/games-23/600/400"
+  },
+  {
+    "id": 24,
+    "name": "Games Item 24",
+    "category": "games",
+    "description": "Produto 24 da categoria Games",
+    "price": 81.42,
+    "stock": 176,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/games-24/600/400"
+  },
+  {
+    "id": 25,
+    "name": "Games Item 25",
+    "category": "games",
+    "description": "Produto 25 da categoria Games",
+    "price": 83.15,
+    "stock": 175,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/games-25/600/400"
+  },
+  {
+    "id": 26,
+    "name": "Games Item 26",
+    "category": "games",
+    "description": "Produto 26 da categoria Games",
+    "price": 84.88,
+    "stock": 174,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/games-26/600/400"
+  },
+  {
+    "id": 27,
+    "name": "Games Item 27",
+    "category": "games",
+    "description": "Produto 27 da categoria Games",
+    "price": 86.61,
+    "stock": 173,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/games-27/600/400"
+  },
+  {
+    "id": 28,
+    "name": "Games Item 28",
+    "category": "games",
+    "description": "Produto 28 da categoria Games",
+    "price": 88.34,
+    "stock": 172,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/games-28/600/400"
+  },
+  {
+    "id": 29,
+    "name": "Games Item 29",
+    "category": "games",
+    "description": "Produto 29 da categoria Games",
+    "price": 90.07,
+    "stock": 171,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/games-29/600/400"
+  },
+  {
+    "id": 30,
+    "name": "Games Item 30",
+    "category": "games",
+    "description": "Produto 30 da categoria Games",
+    "price": 91.8,
+    "stock": 170,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/games-30/600/400"
+  },
+  {
+    "id": 31,
+    "name": "Games Item 31",
+    "category": "games",
+    "description": "Produto 31 da categoria Games",
+    "price": 93.53,
+    "stock": 169,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/games-31/600/400"
+  },
+  {
+    "id": 32,
+    "name": "Games Item 32",
+    "category": "games",
+    "description": "Produto 32 da categoria Games",
+    "price": 95.26,
+    "stock": 168,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/games-32/600/400"
+  },
+  {
+    "id": 33,
+    "name": "Games Item 33",
+    "category": "games",
+    "description": "Produto 33 da categoria Games",
+    "price": 96.99,
+    "stock": 167,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/games-33/600/400"
+  },
+  {
+    "id": 34,
+    "name": "Games Item 34",
+    "category": "games",
+    "description": "Produto 34 da categoria Games",
+    "price": 98.72,
+    "stock": 166,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/games-34/600/400"
+  },
+  {
+    "id": 35,
+    "name": "Games Item 35",
+    "category": "games",
+    "description": "Produto 35 da categoria Games",
+    "price": 100.45,
+    "stock": 165,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/games-35/600/400"
+  },
+  {
+    "id": 36,
+    "name": "Games Item 36",
+    "category": "games",
+    "description": "Produto 36 da categoria Games",
+    "price": 102.18,
+    "stock": 164,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/games-36/600/400"
+  },
+  {
+    "id": 37,
+    "name": "Games Item 37",
+    "category": "games",
+    "description": "Produto 37 da categoria Games",
+    "price": 103.91,
+    "stock": 163,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/games-37/600/400"
+  },
+  {
+    "id": 38,
+    "name": "Games Item 38",
+    "category": "games",
+    "description": "Produto 38 da categoria Games",
+    "price": 105.64,
+    "stock": 162,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/games-38/600/400"
+  },
+  {
+    "id": 39,
+    "name": "Games Item 39",
+    "category": "games",
+    "description": "Produto 39 da categoria Games",
+    "price": 107.37,
+    "stock": 161,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/games-39/600/400"
+  },
+  {
+    "id": 40,
+    "name": "Games Item 40",
+    "category": "games",
+    "description": "Produto 40 da categoria Games",
+    "price": 109.1,
+    "stock": 160,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/games-40/600/400"
+  },
+  {
+    "id": 41,
+    "name": "Games Item 41",
+    "category": "games",
+    "description": "Produto 41 da categoria Games",
+    "price": 110.83,
+    "stock": 159,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/games-41/600/400"
+  },
+  {
+    "id": 42,
+    "name": "Games Item 42",
+    "category": "games",
+    "description": "Produto 42 da categoria Games",
+    "price": 112.56,
+    "stock": 158,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/games-42/600/400"
+  },
+  {
+    "id": 43,
+    "name": "Games Item 43",
+    "category": "games",
+    "description": "Produto 43 da categoria Games",
+    "price": 114.29,
+    "stock": 157,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/games-43/600/400"
+  },
+  {
+    "id": 44,
+    "name": "Games Item 44",
+    "category": "games",
+    "description": "Produto 44 da categoria Games",
+    "price": 116.02,
+    "stock": 156,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/games-44/600/400"
+  },
+  {
+    "id": 45,
+    "name": "Games Item 45",
+    "category": "games",
+    "description": "Produto 45 da categoria Games",
+    "price": 117.75,
+    "stock": 155,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/games-45/600/400"
+  },
+  {
+    "id": 46,
+    "name": "Games Item 46",
+    "category": "games",
+    "description": "Produto 46 da categoria Games",
+    "price": 119.48,
+    "stock": 154,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/games-46/600/400"
+  },
+  {
+    "id": 47,
+    "name": "Games Item 47",
+    "category": "games",
+    "description": "Produto 47 da categoria Games",
+    "price": 121.21,
+    "stock": 153,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/games-47/600/400"
+  },
+  {
+    "id": 48,
+    "name": "Games Item 48",
+    "category": "games",
+    "description": "Produto 48 da categoria Games",
+    "price": 122.94,
+    "stock": 152,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/games-48/600/400"
+  },
+  {
+    "id": 49,
+    "name": "Games Item 49",
+    "category": "games",
+    "description": "Produto 49 da categoria Games",
+    "price": 124.67,
+    "stock": 151,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/games-49/600/400"
+  },
+  {
+    "id": 50,
+    "name": "Games Item 50",
+    "category": "games",
+    "description": "Produto 50 da categoria Games",
+    "price": 126.4,
+    "stock": 150,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/games-50/600/400"
+  },
+  {
+    "id": 51,
+    "name": "Games Item 51",
+    "category": "games",
+    "description": "Produto 51 da categoria Games",
+    "price": 128.13,
+    "stock": 149,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/games-51/600/400"
+  },
+  {
+    "id": 52,
+    "name": "Games Item 52",
+    "category": "games",
+    "description": "Produto 52 da categoria Games",
+    "price": 129.86,
+    "stock": 148,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/games-52/600/400"
+  },
+  {
+    "id": 53,
+    "name": "Games Item 53",
+    "category": "games",
+    "description": "Produto 53 da categoria Games",
+    "price": 131.59,
+    "stock": 147,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/games-53/600/400"
+  },
+  {
+    "id": 54,
+    "name": "Games Item 54",
+    "category": "games",
+    "description": "Produto 54 da categoria Games",
+    "price": 133.32,
+    "stock": 146,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/games-54/600/400"
+  },
+  {
+    "id": 55,
+    "name": "Games Item 55",
+    "category": "games",
+    "description": "Produto 55 da categoria Games",
+    "price": 135.05,
+    "stock": 145,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/games-55/600/400"
+  },
+  {
+    "id": 56,
+    "name": "Games Item 56",
+    "category": "games",
+    "description": "Produto 56 da categoria Games",
+    "price": 136.78,
+    "stock": 144,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/games-56/600/400"
+  },
+  {
+    "id": 57,
+    "name": "Games Item 57",
+    "category": "games",
+    "description": "Produto 57 da categoria Games",
+    "price": 138.51,
+    "stock": 143,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/games-57/600/400"
+  },
+  {
+    "id": 58,
+    "name": "Games Item 58",
+    "category": "games",
+    "description": "Produto 58 da categoria Games",
+    "price": 140.24,
+    "stock": 142,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/games-58/600/400"
+  },
+  {
+    "id": 59,
+    "name": "Games Item 59",
+    "category": "games",
+    "description": "Produto 59 da categoria Games",
+    "price": 141.97,
+    "stock": 141,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/games-59/600/400"
+  },
+  {
+    "id": 60,
+    "name": "Games Item 60",
+    "category": "games",
+    "description": "Produto 60 da categoria Games",
+    "price": 143.7,
+    "stock": 140,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/games-60/600/400"
+  },
+  {
+    "id": 61,
+    "name": "Games Item 61",
+    "category": "games",
+    "description": "Produto 61 da categoria Games",
+    "price": 145.43,
+    "stock": 139,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/games-61/600/400"
+  },
+  {
+    "id": 62,
+    "name": "Games Item 62",
+    "category": "games",
+    "description": "Produto 62 da categoria Games",
+    "price": 147.16,
+    "stock": 138,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/games-62/600/400"
+  },
+  {
+    "id": 63,
+    "name": "Games Item 63",
+    "category": "games",
+    "description": "Produto 63 da categoria Games",
+    "price": 148.89,
+    "stock": 137,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/games-63/600/400"
+  },
+  {
+    "id": 64,
+    "name": "Games Item 64",
+    "category": "games",
+    "description": "Produto 64 da categoria Games",
+    "price": 150.62,
+    "stock": 136,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/games-64/600/400"
+  },
+  {
+    "id": 65,
+    "name": "Games Item 65",
+    "category": "games",
+    "description": "Produto 65 da categoria Games",
+    "price": 152.35,
+    "stock": 135,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/games-65/600/400"
+  },
+  {
+    "id": 66,
+    "name": "Games Item 66",
+    "category": "games",
+    "description": "Produto 66 da categoria Games",
+    "price": 154.08,
+    "stock": 134,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/games-66/600/400"
+  },
+  {
+    "id": 67,
+    "name": "Games Item 67",
+    "category": "games",
+    "description": "Produto 67 da categoria Games",
+    "price": 155.81,
+    "stock": 133,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/games-67/600/400"
+  },
+  {
+    "id": 68,
+    "name": "Games Item 68",
+    "category": "games",
+    "description": "Produto 68 da categoria Games",
+    "price": 157.54,
+    "stock": 132,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/games-68/600/400"
+  },
+  {
+    "id": 69,
+    "name": "Games Item 69",
+    "category": "games",
+    "description": "Produto 69 da categoria Games",
+    "price": 159.27,
+    "stock": 131,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/games-69/600/400"
+  },
+  {
+    "id": 70,
+    "name": "Games Item 70",
+    "category": "games",
+    "description": "Produto 70 da categoria Games",
+    "price": 161,
+    "stock": 130,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/games-70/600/400"
+  },
+  {
+    "id": 71,
+    "name": "Games Item 71",
+    "category": "games",
+    "description": "Produto 71 da categoria Games",
+    "price": 162.73,
+    "stock": 129,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/games-71/600/400"
+  },
+  {
+    "id": 72,
+    "name": "Games Item 72",
+    "category": "games",
+    "description": "Produto 72 da categoria Games",
+    "price": 164.46,
+    "stock": 128,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/games-72/600/400"
+  },
+  {
+    "id": 73,
+    "name": "Games Item 73",
+    "category": "games",
+    "description": "Produto 73 da categoria Games",
+    "price": 166.19,
+    "stock": 127,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/games-73/600/400"
+  },
+  {
+    "id": 74,
+    "name": "Games Item 74",
+    "category": "games",
+    "description": "Produto 74 da categoria Games",
+    "price": 167.92,
+    "stock": 126,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/games-74/600/400"
+  },
+  {
+    "id": 75,
+    "name": "Games Item 75",
+    "category": "games",
+    "description": "Produto 75 da categoria Games",
+    "price": 169.65,
+    "stock": 200,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/games-75/600/400"
+  },
+  {
+    "id": 76,
+    "name": "Games Item 76",
+    "category": "games",
+    "description": "Produto 76 da categoria Games",
+    "price": 171.38,
+    "stock": 199,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/games-76/600/400"
+  },
+  {
+    "id": 77,
+    "name": "Games Item 77",
+    "category": "games",
+    "description": "Produto 77 da categoria Games",
+    "price": 173.11,
+    "stock": 198,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/games-77/600/400"
+  },
+  {
+    "id": 78,
+    "name": "Games Item 78",
+    "category": "games",
+    "description": "Produto 78 da categoria Games",
+    "price": 174.84,
+    "stock": 197,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/games-78/600/400"
+  },
+  {
+    "id": 79,
+    "name": "Games Item 79",
+    "category": "games",
+    "description": "Produto 79 da categoria Games",
+    "price": 176.57,
+    "stock": 196,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/games-79/600/400"
+  },
+  {
+    "id": 80,
+    "name": "Games Item 80",
+    "category": "games",
+    "description": "Produto 80 da categoria Games",
+    "price": 178.3,
+    "stock": 195,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/games-80/600/400"
+  },
+  {
+    "id": 81,
+    "name": "Games Item 81",
+    "category": "games",
+    "description": "Produto 81 da categoria Games",
+    "price": 180.03,
+    "stock": 194,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/games-81/600/400"
+  },
+  {
+    "id": 82,
+    "name": "Games Item 82",
+    "category": "games",
+    "description": "Produto 82 da categoria Games",
+    "price": 181.76,
+    "stock": 193,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/games-82/600/400"
+  },
+  {
+    "id": 83,
+    "name": "Games Item 83",
+    "category": "games",
+    "description": "Produto 83 da categoria Games",
+    "price": 183.49,
+    "stock": 192,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/games-83/600/400"
+  },
+  {
+    "id": 84,
+    "name": "Games Item 84",
+    "category": "games",
+    "description": "Produto 84 da categoria Games",
+    "price": 185.22,
+    "stock": 191,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/games-84/600/400"
+  },
+  {
+    "id": 85,
+    "name": "Games Item 85",
+    "category": "games",
+    "description": "Produto 85 da categoria Games",
+    "price": 186.95,
+    "stock": 190,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/games-85/600/400"
+  },
+  {
+    "id": 86,
+    "name": "Games Item 86",
+    "category": "games",
+    "description": "Produto 86 da categoria Games",
+    "price": 188.68,
+    "stock": 189,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/games-86/600/400"
+  },
+  {
+    "id": 87,
+    "name": "Games Item 87",
+    "category": "games",
+    "description": "Produto 87 da categoria Games",
+    "price": 190.41,
+    "stock": 188,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/games-87/600/400"
+  },
+  {
+    "id": 88,
+    "name": "Games Item 88",
+    "category": "games",
+    "description": "Produto 88 da categoria Games",
+    "price": 192.14,
+    "stock": 187,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/games-88/600/400"
+  },
+  {
+    "id": 89,
+    "name": "Games Item 89",
+    "category": "games",
+    "description": "Produto 89 da categoria Games",
+    "price": 193.87,
+    "stock": 186,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/games-89/600/400"
+  },
+  {
+    "id": 90,
+    "name": "Games Item 90",
+    "category": "games",
+    "description": "Produto 90 da categoria Games",
+    "price": 195.6,
+    "stock": 185,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/games-90/600/400"
+  },
+  {
+    "id": 91,
+    "name": "Games Item 91",
+    "category": "games",
+    "description": "Produto 91 da categoria Games",
+    "price": 197.33,
+    "stock": 184,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/games-91/600/400"
+  },
+  {
+    "id": 92,
+    "name": "Games Item 92",
+    "category": "games",
+    "description": "Produto 92 da categoria Games",
+    "price": 199.06,
+    "stock": 183,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/games-92/600/400"
+  },
+  {
+    "id": 93,
+    "name": "Games Item 93",
+    "category": "games",
+    "description": "Produto 93 da categoria Games",
+    "price": 200.79,
+    "stock": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/games-93/600/400"
+  },
+  {
+    "id": 94,
+    "name": "Games Item 94",
+    "category": "games",
+    "description": "Produto 94 da categoria Games",
+    "price": 202.52,
+    "stock": 181,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/games-94/600/400"
+  },
+  {
+    "id": 95,
+    "name": "Games Item 95",
+    "category": "games",
+    "description": "Produto 95 da categoria Games",
+    "price": 204.25,
+    "stock": 180,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/games-95/600/400"
+  },
+  {
+    "id": 96,
+    "name": "Games Item 96",
+    "category": "games",
+    "description": "Produto 96 da categoria Games",
+    "price": 205.98,
+    "stock": 179,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/games-96/600/400"
+  },
+  {
+    "id": 97,
+    "name": "Games Item 97",
+    "category": "games",
+    "description": "Produto 97 da categoria Games",
+    "price": 207.71,
+    "stock": 178,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/games-97/600/400"
+  },
+  {
+    "id": 98,
+    "name": "Games Item 98",
+    "category": "games",
+    "description": "Produto 98 da categoria Games",
+    "price": 209.44,
+    "stock": 177,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/games-98/600/400"
+  },
+  {
+    "id": 99,
+    "name": "Games Item 99",
+    "category": "games",
+    "description": "Produto 99 da categoria Games",
+    "price": 211.17,
+    "stock": 176,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/games-99/600/400"
+  },
+  {
+    "id": 100,
+    "name": "Games Item 100",
+    "category": "games",
+    "description": "Produto 100 da categoria Games",
+    "price": 212.9,
+    "stock": 175,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/games-100/600/400"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "name": "nexxus-fakeapi",
+  "version": "1.0.0",
+  "description": "Fake API em Node.js para testar o projeto Nexxus",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "fake-api",
+    "node",
+    "express",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

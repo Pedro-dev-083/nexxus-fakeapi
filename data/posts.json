@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "name": "Posts Item 1",
+    "category": "posts",
+    "description": "Produto 1 da categoria Posts",
+    "price": 41.63,
+    "stock": 199,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/posts-1/600/400"
+  },
+  {
+    "id": 2,
+    "name": "Posts Item 2",
+    "category": "posts",
+    "description": "Produto 2 da categoria Posts",
+    "price": 43.36,
+    "stock": 198,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/posts-2/600/400"
+  },
+  {
+    "id": 3,
+    "name": "Posts Item 3",
+    "category": "posts",
+    "description": "Produto 3 da categoria Posts",
+    "price": 45.09,
+    "stock": 197,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/posts-3/600/400"
+  },
+  {
+    "id": 4,
+    "name": "Posts Item 4",
+    "category": "posts",
+    "description": "Produto 4 da categoria Posts",
+    "price": 46.82,
+    "stock": 196,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/posts-4/600/400"
+  },
+  {
+    "id": 5,
+    "name": "Posts Item 5",
+    "category": "posts",
+    "description": "Produto 5 da categoria Posts",
+    "price": 48.55,
+    "stock": 195,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/posts-5/600/400"
+  },
+  {
+    "id": 6,
+    "name": "Posts Item 6",
+    "category": "posts",
+    "description": "Produto 6 da categoria Posts",
+    "price": 50.28,
+    "stock": 194,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/posts-6/600/400"
+  },
+  {
+    "id": 7,
+    "name": "Posts Item 7",
+    "category": "posts",
+    "description": "Produto 7 da categoria Posts",
+    "price": 52.01,
+    "stock": 193,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/posts-7/600/400"
+  },
+  {
+    "id": 8,
+    "name": "Posts Item 8",
+    "category": "posts",
+    "description": "Produto 8 da categoria Posts",
+    "price": 53.74,
+    "stock": 192,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/posts-8/600/400"
+  },
+  {
+    "id": 9,
+    "name": "Posts Item 9",
+    "category": "posts",
+    "description": "Produto 9 da categoria Posts",
+    "price": 55.47,
+    "stock": 191,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/posts-9/600/400"
+  },
+  {
+    "id": 10,
+    "name": "Posts Item 10",
+    "category": "posts",
+    "description": "Produto 10 da categoria Posts",
+    "price": 57.2,
+    "stock": 190,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/posts-10/600/400"
+  },
+  {
+    "id": 11,
+    "name": "Posts Item 11",
+    "category": "posts",
+    "description": "Produto 11 da categoria Posts",
+    "price": 58.93,
+    "stock": 189,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/posts-11/600/400"
+  },
+  {
+    "id": 12,
+    "name": "Posts Item 12",
+    "category": "posts",
+    "description": "Produto 12 da categoria Posts",
+    "price": 60.66,
+    "stock": 188,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/posts-12/600/400"
+  },
+  {
+    "id": 13,
+    "name": "Posts Item 13",
+    "category": "posts",
+    "description": "Produto 13 da categoria Posts",
+    "price": 62.39,
+    "stock": 187,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/posts-13/600/400"
+  },
+  {
+    "id": 14,
+    "name": "Posts Item 14",
+    "category": "posts",
+    "description": "Produto 14 da categoria Posts",
+    "price": 64.12,
+    "stock": 186,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/posts-14/600/400"
+  },
+  {
+    "id": 15,
+    "name": "Posts Item 15",
+    "category": "posts",
+    "description": "Produto 15 da categoria Posts",
+    "price": 65.85,
+    "stock": 185,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/posts-15/600/400"
+  },
+  {
+    "id": 16,
+    "name": "Posts Item 16",
+    "category": "posts",
+    "description": "Produto 16 da categoria Posts",
+    "price": 67.58,
+    "stock": 184,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/posts-16/600/400"
+  },
+  {
+    "id": 17,
+    "name": "Posts Item 17",
+    "category": "posts",
+    "description": "Produto 17 da categoria Posts",
+    "price": 69.31,
+    "stock": 183,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/posts-17/600/400"
+  },
+  {
+    "id": 18,
+    "name": "Posts Item 18",
+    "category": "posts",
+    "description": "Produto 18 da categoria Posts",
+    "price": 71.04,
+    "stock": 182,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/posts-18/600/400"
+  },
+  {
+    "id": 19,
+    "name": "Posts Item 19",
+    "category": "posts",
+    "description": "Produto 19 da categoria Posts",
+    "price": 72.77,
+    "stock": 181,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/posts-19/600/400"
+  },
+  {
+    "id": 20,
+    "name": "Posts Item 20",
+    "category": "posts",
+    "description": "Produto 20 da categoria Posts",
+    "price": 74.5,
+    "stock": 180,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/posts-20/600/400"
+  },
+  {
+    "id": 21,
+    "name": "Posts Item 21",
+    "category": "posts",
+    "description": "Produto 21 da categoria Posts",
+    "price": 76.23,
+    "stock": 179,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/posts-21/600/400"
+  },
+  {
+    "id": 22,
+    "name": "Posts Item 22",
+    "category": "posts",
+    "description": "Produto 22 da categoria Posts",
+    "price": 77.96,
+    "stock": 178,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/posts-22/600/400"
+  },
+  {
+    "id": 23,
+    "name": "Posts Item 23",
+    "category": "posts",
+    "description": "Produto 23 da categoria Posts",
+    "price": 79.69,
+    "stock": 177,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/posts-23/600/400"
+  },
+  {
+    "id": 24,
+    "name": "Posts Item 24",
+    "category": "posts",
+    "description": "Produto 24 da categoria Posts",
+    "price": 81.42,
+    "stock": 176,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/posts-24/600/400"
+  },
+  {
+    "id": 25,
+    "name": "Posts Item 25",
+    "category": "posts",
+    "description": "Produto 25 da categoria Posts",
+    "price": 83.15,
+    "stock": 175,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/posts-25/600/400"
+  },
+  {
+    "id": 26,
+    "name": "Posts Item 26",
+    "category": "posts",
+    "description": "Produto 26 da categoria Posts",
+    "price": 84.88,
+    "stock": 174,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/posts-26/600/400"
+  },
+  {
+    "id": 27,
+    "name": "Posts Item 27",
+    "category": "posts",
+    "description": "Produto 27 da categoria Posts",
+    "price": 86.61,
+    "stock": 173,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/posts-27/600/400"
+  },
+  {
+    "id": 28,
+    "name": "Posts Item 28",
+    "category": "posts",
+    "description": "Produto 28 da categoria Posts",
+    "price": 88.34,
+    "stock": 172,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/posts-28/600/400"
+  },
+  {
+    "id": 29,
+    "name": "Posts Item 29",
+    "category": "posts",
+    "description": "Produto 29 da categoria Posts",
+    "price": 90.07,
+    "stock": 171,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/posts-29/600/400"
+  },
+  {
+    "id": 30,
+    "name": "Posts Item 30",
+    "category": "posts",
+    "description": "Produto 30 da categoria Posts",
+    "price": 91.8,
+    "stock": 170,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/posts-30/600/400"
+  },
+  {
+    "id": 31,
+    "name": "Posts Item 31",
+    "category": "posts",
+    "description": "Produto 31 da categoria Posts",
+    "price": 93.53,
+    "stock": 169,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/posts-31/600/400"
+  },
+  {
+    "id": 32,
+    "name": "Posts Item 32",
+    "category": "posts",
+    "description": "Produto 32 da categoria Posts",
+    "price": 95.26,
+    "stock": 168,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/posts-32/600/400"
+  },
+  {
+    "id": 33,
+    "name": "Posts Item 33",
+    "category": "posts",
+    "description": "Produto 33 da categoria Posts",
+    "price": 96.99,
+    "stock": 167,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/posts-33/600/400"
+  },
+  {
+    "id": 34,
+    "name": "Posts Item 34",
+    "category": "posts",
+    "description": "Produto 34 da categoria Posts",
+    "price": 98.72,
+    "stock": 166,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/posts-34/600/400"
+  },
+  {
+    "id": 35,
+    "name": "Posts Item 35",
+    "category": "posts",
+    "description": "Produto 35 da categoria Posts",
+    "price": 100.45,
+    "stock": 165,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/posts-35/600/400"
+  },
+  {
+    "id": 36,
+    "name": "Posts Item 36",
+    "category": "posts",
+    "description": "Produto 36 da categoria Posts",
+    "price": 102.18,
+    "stock": 164,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/posts-36/600/400"
+  },
+  {
+    "id": 37,
+    "name": "Posts Item 37",
+    "category": "posts",
+    "description": "Produto 37 da categoria Posts",
+    "price": 103.91,
+    "stock": 163,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/posts-37/600/400"
+  },
+  {
+    "id": 38,
+    "name": "Posts Item 38",
+    "category": "posts",
+    "description": "Produto 38 da categoria Posts",
+    "price": 105.64,
+    "stock": 162,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/posts-38/600/400"
+  },
+  {
+    "id": 39,
+    "name": "Posts Item 39",
+    "category": "posts",
+    "description": "Produto 39 da categoria Posts",
+    "price": 107.37,
+    "stock": 161,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/posts-39/600/400"
+  },
+  {
+    "id": 40,
+    "name": "Posts Item 40",
+    "category": "posts",
+    "description": "Produto 40 da categoria Posts",
+    "price": 109.1,
+    "stock": 160,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/posts-40/600/400"
+  },
+  {
+    "id": 41,
+    "name": "Posts Item 41",
+    "category": "posts",
+    "description": "Produto 41 da categoria Posts",
+    "price": 110.83,
+    "stock": 159,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/posts-41/600/400"
+  },
+  {
+    "id": 42,
+    "name": "Posts Item 42",
+    "category": "posts",
+    "description": "Produto 42 da categoria Posts",
+    "price": 112.56,
+    "stock": 158,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/posts-42/600/400"
+  },
+  {
+    "id": 43,
+    "name": "Posts Item 43",
+    "category": "posts",
+    "description": "Produto 43 da categoria Posts",
+    "price": 114.29,
+    "stock": 157,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/posts-43/600/400"
+  },
+  {
+    "id": 44,
+    "name": "Posts Item 44",
+    "category": "posts",
+    "description": "Produto 44 da categoria Posts",
+    "price": 116.02,
+    "stock": 156,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/posts-44/600/400"
+  },
+  {
+    "id": 45,
+    "name": "Posts Item 45",
+    "category": "posts",
+    "description": "Produto 45 da categoria Posts",
+    "price": 117.75,
+    "stock": 155,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/posts-45/600/400"
+  },
+  {
+    "id": 46,
+    "name": "Posts Item 46",
+    "category": "posts",
+    "description": "Produto 46 da categoria Posts",
+    "price": 119.48,
+    "stock": 154,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/posts-46/600/400"
+  },
+  {
+    "id": 47,
+    "name": "Posts Item 47",
+    "category": "posts",
+    "description": "Produto 47 da categoria Posts",
+    "price": 121.21,
+    "stock": 153,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/posts-47/600/400"
+  },
+  {
+    "id": 48,
+    "name": "Posts Item 48",
+    "category": "posts",
+    "description": "Produto 48 da categoria Posts",
+    "price": 122.94,
+    "stock": 152,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/posts-48/600/400"
+  },
+  {
+    "id": 49,
+    "name": "Posts Item 49",
+    "category": "posts",
+    "description": "Produto 49 da categoria Posts",
+    "price": 124.67,
+    "stock": 151,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/posts-49/600/400"
+  },
+  {
+    "id": 50,
+    "name": "Posts Item 50",
+    "category": "posts",
+    "description": "Produto 50 da categoria Posts",
+    "price": 126.4,
+    "stock": 150,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/posts-50/600/400"
+  },
+  {
+    "id": 51,
+    "name": "Posts Item 51",
+    "category": "posts",
+    "description": "Produto 51 da categoria Posts",
+    "price": 128.13,
+    "stock": 149,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/posts-51/600/400"
+  },
+  {
+    "id": 52,
+    "name": "Posts Item 52",
+    "category": "posts",
+    "description": "Produto 52 da categoria Posts",
+    "price": 129.86,
+    "stock": 148,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/posts-52/600/400"
+  },
+  {
+    "id": 53,
+    "name": "Posts Item 53",
+    "category": "posts",
+    "description": "Produto 53 da categoria Posts",
+    "price": 131.59,
+    "stock": 147,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/posts-53/600/400"
+  },
+  {
+    "id": 54,
+    "name": "Posts Item 54",
+    "category": "posts",
+    "description": "Produto 54 da categoria Posts",
+    "price": 133.32,
+    "stock": 146,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/posts-54/600/400"
+  },
+  {
+    "id": 55,
+    "name": "Posts Item 55",
+    "category": "posts",
+    "description": "Produto 55 da categoria Posts",
+    "price": 135.05,
+    "stock": 145,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/posts-55/600/400"
+  },
+  {
+    "id": 56,
+    "name": "Posts Item 56",
+    "category": "posts",
+    "description": "Produto 56 da categoria Posts",
+    "price": 136.78,
+    "stock": 144,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/posts-56/600/400"
+  },
+  {
+    "id": 57,
+    "name": "Posts Item 57",
+    "category": "posts",
+    "description": "Produto 57 da categoria Posts",
+    "price": 138.51,
+    "stock": 143,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/posts-57/600/400"
+  },
+  {
+    "id": 58,
+    "name": "Posts Item 58",
+    "category": "posts",
+    "description": "Produto 58 da categoria Posts",
+    "price": 140.24,
+    "stock": 142,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/posts-58/600/400"
+  },
+  {
+    "id": 59,
+    "name": "Posts Item 59",
+    "category": "posts",
+    "description": "Produto 59 da categoria Posts",
+    "price": 141.97,
+    "stock": 141,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/posts-59/600/400"
+  },
+  {
+    "id": 60,
+    "name": "Posts Item 60",
+    "category": "posts",
+    "description": "Produto 60 da categoria Posts",
+    "price": 143.7,
+    "stock": 140,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/posts-60/600/400"
+  },
+  {
+    "id": 61,
+    "name": "Posts Item 61",
+    "category": "posts",
+    "description": "Produto 61 da categoria Posts",
+    "price": 145.43,
+    "stock": 139,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/posts-61/600/400"
+  },
+  {
+    "id": 62,
+    "name": "Posts Item 62",
+    "category": "posts",
+    "description": "Produto 62 da categoria Posts",
+    "price": 147.16,
+    "stock": 138,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/posts-62/600/400"
+  },
+  {
+    "id": 63,
+    "name": "Posts Item 63",
+    "category": "posts",
+    "description": "Produto 63 da categoria Posts",
+    "price": 148.89,
+    "stock": 137,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/posts-63/600/400"
+  },
+  {
+    "id": 64,
+    "name": "Posts Item 64",
+    "category": "posts",
+    "description": "Produto 64 da categoria Posts",
+    "price": 150.62,
+    "stock": 136,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/posts-64/600/400"
+  },
+  {
+    "id": 65,
+    "name": "Posts Item 65",
+    "category": "posts",
+    "description": "Produto 65 da categoria Posts",
+    "price": 152.35,
+    "stock": 135,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/posts-65/600/400"
+  },
+  {
+    "id": 66,
+    "name": "Posts Item 66",
+    "category": "posts",
+    "description": "Produto 66 da categoria Posts",
+    "price": 154.08,
+    "stock": 134,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/posts-66/600/400"
+  },
+  {
+    "id": 67,
+    "name": "Posts Item 67",
+    "category": "posts",
+    "description": "Produto 67 da categoria Posts",
+    "price": 155.81,
+    "stock": 133,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/posts-67/600/400"
+  },
+  {
+    "id": 68,
+    "name": "Posts Item 68",
+    "category": "posts",
+    "description": "Produto 68 da categoria Posts",
+    "price": 157.54,
+    "stock": 132,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/posts-68/600/400"
+  },
+  {
+    "id": 69,
+    "name": "Posts Item 69",
+    "category": "posts",
+    "description": "Produto 69 da categoria Posts",
+    "price": 159.27,
+    "stock": 131,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/posts-69/600/400"
+  },
+  {
+    "id": 70,
+    "name": "Posts Item 70",
+    "category": "posts",
+    "description": "Produto 70 da categoria Posts",
+    "price": 161,
+    "stock": 130,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/posts-70/600/400"
+  },
+  {
+    "id": 71,
+    "name": "Posts Item 71",
+    "category": "posts",
+    "description": "Produto 71 da categoria Posts",
+    "price": 162.73,
+    "stock": 129,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/posts-71/600/400"
+  },
+  {
+    "id": 72,
+    "name": "Posts Item 72",
+    "category": "posts",
+    "description": "Produto 72 da categoria Posts",
+    "price": 164.46,
+    "stock": 128,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/posts-72/600/400"
+  },
+  {
+    "id": 73,
+    "name": "Posts Item 73",
+    "category": "posts",
+    "description": "Produto 73 da categoria Posts",
+    "price": 166.19,
+    "stock": 127,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/posts-73/600/400"
+  },
+  {
+    "id": 74,
+    "name": "Posts Item 74",
+    "category": "posts",
+    "description": "Produto 74 da categoria Posts",
+    "price": 167.92,
+    "stock": 126,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/posts-74/600/400"
+  },
+  {
+    "id": 75,
+    "name": "Posts Item 75",
+    "category": "posts",
+    "description": "Produto 75 da categoria Posts",
+    "price": 169.65,
+    "stock": 200,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/posts-75/600/400"
+  },
+  {
+    "id": 76,
+    "name": "Posts Item 76",
+    "category": "posts",
+    "description": "Produto 76 da categoria Posts",
+    "price": 171.38,
+    "stock": 199,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/posts-76/600/400"
+  },
+  {
+    "id": 77,
+    "name": "Posts Item 77",
+    "category": "posts",
+    "description": "Produto 77 da categoria Posts",
+    "price": 173.11,
+    "stock": 198,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/posts-77/600/400"
+  },
+  {
+    "id": 78,
+    "name": "Posts Item 78",
+    "category": "posts",
+    "description": "Produto 78 da categoria Posts",
+    "price": 174.84,
+    "stock": 197,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/posts-78/600/400"
+  },
+  {
+    "id": 79,
+    "name": "Posts Item 79",
+    "category": "posts",
+    "description": "Produto 79 da categoria Posts",
+    "price": 176.57,
+    "stock": 196,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/posts-79/600/400"
+  },
+  {
+    "id": 80,
+    "name": "Posts Item 80",
+    "category": "posts",
+    "description": "Produto 80 da categoria Posts",
+    "price": 178.3,
+    "stock": 195,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/posts-80/600/400"
+  },
+  {
+    "id": 81,
+    "name": "Posts Item 81",
+    "category": "posts",
+    "description": "Produto 81 da categoria Posts",
+    "price": 180.03,
+    "stock": 194,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/posts-81/600/400"
+  },
+  {
+    "id": 82,
+    "name": "Posts Item 82",
+    "category": "posts",
+    "description": "Produto 82 da categoria Posts",
+    "price": 181.76,
+    "stock": 193,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/posts-82/600/400"
+  },
+  {
+    "id": 83,
+    "name": "Posts Item 83",
+    "category": "posts",
+    "description": "Produto 83 da categoria Posts",
+    "price": 183.49,
+    "stock": 192,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/posts-83/600/400"
+  },
+  {
+    "id": 84,
+    "name": "Posts Item 84",
+    "category": "posts",
+    "description": "Produto 84 da categoria Posts",
+    "price": 185.22,
+    "stock": 191,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/posts-84/600/400"
+  },
+  {
+    "id": 85,
+    "name": "Posts Item 85",
+    "category": "posts",
+    "description": "Produto 85 da categoria Posts",
+    "price": 186.95,
+    "stock": 190,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/posts-85/600/400"
+  },
+  {
+    "id": 86,
+    "name": "Posts Item 86",
+    "category": "posts",
+    "description": "Produto 86 da categoria Posts",
+    "price": 188.68,
+    "stock": 189,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/posts-86/600/400"
+  },
+  {
+    "id": 87,
+    "name": "Posts Item 87",
+    "category": "posts",
+    "description": "Produto 87 da categoria Posts",
+    "price": 190.41,
+    "stock": 188,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/posts-87/600/400"
+  },
+  {
+    "id": 88,
+    "name": "Posts Item 88",
+    "category": "posts",
+    "description": "Produto 88 da categoria Posts",
+    "price": 192.14,
+    "stock": 187,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/posts-88/600/400"
+  },
+  {
+    "id": 89,
+    "name": "Posts Item 89",
+    "category": "posts",
+    "description": "Produto 89 da categoria Posts",
+    "price": 193.87,
+    "stock": 186,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/posts-89/600/400"
+  },
+  {
+    "id": 90,
+    "name": "Posts Item 90",
+    "category": "posts",
+    "description": "Produto 90 da categoria Posts",
+    "price": 195.6,
+    "stock": 185,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/posts-90/600/400"
+  },
+  {
+    "id": 91,
+    "name": "Posts Item 91",
+    "category": "posts",
+    "description": "Produto 91 da categoria Posts",
+    "price": 197.33,
+    "stock": 184,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/posts-91/600/400"
+  },
+  {
+    "id": 92,
+    "name": "Posts Item 92",
+    "category": "posts",
+    "description": "Produto 92 da categoria Posts",
+    "price": 199.06,
+    "stock": 183,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/posts-92/600/400"
+  },
+  {
+    "id": 93,
+    "name": "Posts Item 93",
+    "category": "posts",
+    "description": "Produto 93 da categoria Posts",
+    "price": 200.79,
+    "stock": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/posts-93/600/400"
+  },
+  {
+    "id": 94,
+    "name": "Posts Item 94",
+    "category": "posts",
+    "description": "Produto 94 da categoria Posts",
+    "price": 202.52,
+    "stock": 181,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/posts-94/600/400"
+  },
+  {
+    "id": 95,
+    "name": "Posts Item 95",
+    "category": "posts",
+    "description": "Produto 95 da categoria Posts",
+    "price": 204.25,
+    "stock": 180,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/posts-95/600/400"
+  },
+  {
+    "id": 96,
+    "name": "Posts Item 96",
+    "category": "posts",
+    "description": "Produto 96 da categoria Posts",
+    "price": 205.98,
+    "stock": 179,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/posts-96/600/400"
+  },
+  {
+    "id": 97,
+    "name": "Posts Item 97",
+    "category": "posts",
+    "description": "Produto 97 da categoria Posts",
+    "price": 207.71,
+    "stock": 178,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/posts-97/600/400"
+  },
+  {
+    "id": 98,
+    "name": "Posts Item 98",
+    "category": "posts",
+    "description": "Produto 98 da categoria Posts",
+    "price": 209.44,
+    "stock": 177,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/posts-98/600/400"
+  },
+  {
+    "id": 99,
+    "name": "Posts Item 99",
+    "category": "posts",
+    "description": "Produto 99 da categoria Posts",
+    "price": 211.17,
+    "stock": 176,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/posts-99/600/400"
+  },
+  {
+    "id": 100,
+    "name": "Posts Item 100",
+    "category": "posts",
+    "description": "Produto 100 da categoria Posts",
+    "price": 212.9,
+    "stock": 175,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/posts-100/600/400"
+  }
+]

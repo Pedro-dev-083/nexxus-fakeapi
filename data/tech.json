@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "name": "Tech Item 1",
+    "category": "tech",
+    "description": "Produto 1 da categoria Tech",
+    "price": 41.63,
+    "stock": 199,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/tech-1/600/400"
+  },
+  {
+    "id": 2,
+    "name": "Tech Item 2",
+    "category": "tech",
+    "description": "Produto 2 da categoria Tech",
+    "price": 43.36,
+    "stock": 198,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/tech-2/600/400"
+  },
+  {
+    "id": 3,
+    "name": "Tech Item 3",
+    "category": "tech",
+    "description": "Produto 3 da categoria Tech",
+    "price": 45.09,
+    "stock": 197,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/tech-3/600/400"
+  },
+  {
+    "id": 4,
+    "name": "Tech Item 4",
+    "category": "tech",
+    "description": "Produto 4 da categoria Tech",
+    "price": 46.82,
+    "stock": 196,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/tech-4/600/400"
+  },
+  {
+    "id": 5,
+    "name": "Tech Item 5",
+    "category": "tech",
+    "description": "Produto 5 da categoria Tech",
+    "price": 48.55,
+    "stock": 195,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/tech-5/600/400"
+  },
+  {
+    "id": 6,
+    "name": "Tech Item 6",
+    "category": "tech",
+    "description": "Produto 6 da categoria Tech",
+    "price": 50.28,
+    "stock": 194,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/tech-6/600/400"
+  },
+  {
+    "id": 7,
+    "name": "Tech Item 7",
+    "category": "tech",
+    "description": "Produto 7 da categoria Tech",
+    "price": 52.01,
+    "stock": 193,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/tech-7/600/400"
+  },
+  {
+    "id": 8,
+    "name": "Tech Item 8",
+    "category": "tech",
+    "description": "Produto 8 da categoria Tech",
+    "price": 53.74,
+    "stock": 192,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/tech-8/600/400"
+  },
+  {
+    "id": 9,
+    "name": "Tech Item 9",
+    "category": "tech",
+    "description": "Produto 9 da categoria Tech",
+    "price": 55.47,
+    "stock": 191,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/tech-9/600/400"
+  },
+  {
+    "id": 10,
+    "name": "Tech Item 10",
+    "category": "tech",
+    "description": "Produto 10 da categoria Tech",
+    "price": 57.2,
+    "stock": 190,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/tech-10/600/400"
+  },
+  {
+    "id": 11,
+    "name": "Tech Item 11",
+    "category": "tech",
+    "description": "Produto 11 da categoria Tech",
+    "price": 58.93,
+    "stock": 189,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/tech-11/600/400"
+  },
+  {
+    "id": 12,
+    "name": "Tech Item 12",
+    "category": "tech",
+    "description": "Produto 12 da categoria Tech",
+    "price": 60.66,
+    "stock": 188,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/tech-12/600/400"
+  },
+  {
+    "id": 13,
+    "name": "Tech Item 13",
+    "category": "tech",
+    "description": "Produto 13 da categoria Tech",
+    "price": 62.39,
+    "stock": 187,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/tech-13/600/400"
+  },
+  {
+    "id": 14,
+    "name": "Tech Item 14",
+    "category": "tech",
+    "description": "Produto 14 da categoria Tech",
+    "price": 64.12,
+    "stock": 186,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/tech-14/600/400"
+  },
+  {
+    "id": 15,
+    "name": "Tech Item 15",
+    "category": "tech",
+    "description": "Produto 15 da categoria Tech",
+    "price": 65.85,
+    "stock": 185,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/tech-15/600/400"
+  },
+  {
+    "id": 16,
+    "name": "Tech Item 16",
+    "category": "tech",
+    "description": "Produto 16 da categoria Tech",
+    "price": 67.58,
+    "stock": 184,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/tech-16/600/400"
+  },
+  {
+    "id": 17,
+    "name": "Tech Item 17",
+    "category": "tech",
+    "description": "Produto 17 da categoria Tech",
+    "price": 69.31,
+    "stock": 183,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/tech-17/600/400"
+  },
+  {
+    "id": 18,
+    "name": "Tech Item 18",
+    "category": "tech",
+    "description": "Produto 18 da categoria Tech",
+    "price": 71.04,
+    "stock": 182,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/tech-18/600/400"
+  },
+  {
+    "id": 19,
+    "name": "Tech Item 19",
+    "category": "tech",
+    "description": "Produto 19 da categoria Tech",
+    "price": 72.77,
+    "stock": 181,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/tech-19/600/400"
+  },
+  {
+    "id": 20,
+    "name": "Tech Item 20",
+    "category": "tech",
+    "description": "Produto 20 da categoria Tech",
+    "price": 74.5,
+    "stock": 180,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/tech-20/600/400"
+  },
+  {
+    "id": 21,
+    "name": "Tech Item 21",
+    "category": "tech",
+    "description": "Produto 21 da categoria Tech",
+    "price": 76.23,
+    "stock": 179,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/tech-21/600/400"
+  },
+  {
+    "id": 22,
+    "name": "Tech Item 22",
+    "category": "tech",
+    "description": "Produto 22 da categoria Tech",
+    "price": 77.96,
+    "stock": 178,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/tech-22/600/400"
+  },
+  {
+    "id": 23,
+    "name": "Tech Item 23",
+    "category": "tech",
+    "description": "Produto 23 da categoria Tech",
+    "price": 79.69,
+    "stock": 177,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/tech-23/600/400"
+  },
+  {
+    "id": 24,
+    "name": "Tech Item 24",
+    "category": "tech",
+    "description": "Produto 24 da categoria Tech",
+    "price": 81.42,
+    "stock": 176,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/tech-24/600/400"
+  },
+  {
+    "id": 25,
+    "name": "Tech Item 25",
+    "category": "tech",
+    "description": "Produto 25 da categoria Tech",
+    "price": 83.15,
+    "stock": 175,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/tech-25/600/400"
+  },
+  {
+    "id": 26,
+    "name": "Tech Item 26",
+    "category": "tech",
+    "description": "Produto 26 da categoria Tech",
+    "price": 84.88,
+    "stock": 174,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/tech-26/600/400"
+  },
+  {
+    "id": 27,
+    "name": "Tech Item 27",
+    "category": "tech",
+    "description": "Produto 27 da categoria Tech",
+    "price": 86.61,
+    "stock": 173,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/tech-27/600/400"
+  },
+  {
+    "id": 28,
+    "name": "Tech Item 28",
+    "category": "tech",
+    "description": "Produto 28 da categoria Tech",
+    "price": 88.34,
+    "stock": 172,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/tech-28/600/400"
+  },
+  {
+    "id": 29,
+    "name": "Tech Item 29",
+    "category": "tech",
+    "description": "Produto 29 da categoria Tech",
+    "price": 90.07,
+    "stock": 171,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/tech-29/600/400"
+  },
+  {
+    "id": 30,
+    "name": "Tech Item 30",
+    "category": "tech",
+    "description": "Produto 30 da categoria Tech",
+    "price": 91.8,
+    "stock": 170,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/tech-30/600/400"
+  },
+  {
+    "id": 31,
+    "name": "Tech Item 31",
+    "category": "tech",
+    "description": "Produto 31 da categoria Tech",
+    "price": 93.53,
+    "stock": 169,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/tech-31/600/400"
+  },
+  {
+    "id": 32,
+    "name": "Tech Item 32",
+    "category": "tech",
+    "description": "Produto 32 da categoria Tech",
+    "price": 95.26,
+    "stock": 168,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/tech-32/600/400"
+  },
+  {
+    "id": 33,
+    "name": "Tech Item 33",
+    "category": "tech",
+    "description": "Produto 33 da categoria Tech",
+    "price": 96.99,
+    "stock": 167,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/tech-33/600/400"
+  },
+  {
+    "id": 34,
+    "name": "Tech Item 34",
+    "category": "tech",
+    "description": "Produto 34 da categoria Tech",
+    "price": 98.72,
+    "stock": 166,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/tech-34/600/400"
+  },
+  {
+    "id": 35,
+    "name": "Tech Item 35",
+    "category": "tech",
+    "description": "Produto 35 da categoria Tech",
+    "price": 100.45,
+    "stock": 165,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/tech-35/600/400"
+  },
+  {
+    "id": 36,
+    "name": "Tech Item 36",
+    "category": "tech",
+    "description": "Produto 36 da categoria Tech",
+    "price": 102.18,
+    "stock": 164,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/tech-36/600/400"
+  },
+  {
+    "id": 37,
+    "name": "Tech Item 37",
+    "category": "tech",
+    "description": "Produto 37 da categoria Tech",
+    "price": 103.91,
+    "stock": 163,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/tech-37/600/400"
+  },
+  {
+    "id": 38,
+    "name": "Tech Item 38",
+    "category": "tech",
+    "description": "Produto 38 da categoria Tech",
+    "price": 105.64,
+    "stock": 162,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/tech-38/600/400"
+  },
+  {
+    "id": 39,
+    "name": "Tech Item 39",
+    "category": "tech",
+    "description": "Produto 39 da categoria Tech",
+    "price": 107.37,
+    "stock": 161,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/tech-39/600/400"
+  },
+  {
+    "id": 40,
+    "name": "Tech Item 40",
+    "category": "tech",
+    "description": "Produto 40 da categoria Tech",
+    "price": 109.1,
+    "stock": 160,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/tech-40/600/400"
+  },
+  {
+    "id": 41,
+    "name": "Tech Item 41",
+    "category": "tech",
+    "description": "Produto 41 da categoria Tech",
+    "price": 110.83,
+    "stock": 159,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/tech-41/600/400"
+  },
+  {
+    "id": 42,
+    "name": "Tech Item 42",
+    "category": "tech",
+    "description": "Produto 42 da categoria Tech",
+    "price": 112.56,
+    "stock": 158,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/tech-42/600/400"
+  },
+  {
+    "id": 43,
+    "name": "Tech Item 43",
+    "category": "tech",
+    "description": "Produto 43 da categoria Tech",
+    "price": 114.29,
+    "stock": 157,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/tech-43/600/400"
+  },
+  {
+    "id": 44,
+    "name": "Tech Item 44",
+    "category": "tech",
+    "description": "Produto 44 da categoria Tech",
+    "price": 116.02,
+    "stock": 156,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/tech-44/600/400"
+  },
+  {
+    "id": 45,
+    "name": "Tech Item 45",
+    "category": "tech",
+    "description": "Produto 45 da categoria Tech",
+    "price": 117.75,
+    "stock": 155,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/tech-45/600/400"
+  },
+  {
+    "id": 46,
+    "name": "Tech Item 46",
+    "category": "tech",
+    "description": "Produto 46 da categoria Tech",
+    "price": 119.48,
+    "stock": 154,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/tech-46/600/400"
+  },
+  {
+    "id": 47,
+    "name": "Tech Item 47",
+    "category": "tech",
+    "description": "Produto 47 da categoria Tech",
+    "price": 121.21,
+    "stock": 153,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/tech-47/600/400"
+  },
+  {
+    "id": 48,
+    "name": "Tech Item 48",
+    "category": "tech",
+    "description": "Produto 48 da categoria Tech",
+    "price": 122.94,
+    "stock": 152,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/tech-48/600/400"
+  },
+  {
+    "id": 49,
+    "name": "Tech Item 49",
+    "category": "tech",
+    "description": "Produto 49 da categoria Tech",
+    "price": 124.67,
+    "stock": 151,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/tech-49/600/400"
+  },
+  {
+    "id": 50,
+    "name": "Tech Item 50",
+    "category": "tech",
+    "description": "Produto 50 da categoria Tech",
+    "price": 126.4,
+    "stock": 150,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/tech-50/600/400"
+  },
+  {
+    "id": 51,
+    "name": "Tech Item 51",
+    "category": "tech",
+    "description": "Produto 51 da categoria Tech",
+    "price": 128.13,
+    "stock": 149,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/tech-51/600/400"
+  },
+  {
+    "id": 52,
+    "name": "Tech Item 52",
+    "category": "tech",
+    "description": "Produto 52 da categoria Tech",
+    "price": 129.86,
+    "stock": 148,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/tech-52/600/400"
+  },
+  {
+    "id": 53,
+    "name": "Tech Item 53",
+    "category": "tech",
+    "description": "Produto 53 da categoria Tech",
+    "price": 131.59,
+    "stock": 147,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/tech-53/600/400"
+  },
+  {
+    "id": 54,
+    "name": "Tech Item 54",
+    "category": "tech",
+    "description": "Produto 54 da categoria Tech",
+    "price": 133.32,
+    "stock": 146,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/tech-54/600/400"
+  },
+  {
+    "id": 55,
+    "name": "Tech Item 55",
+    "category": "tech",
+    "description": "Produto 55 da categoria Tech",
+    "price": 135.05,
+    "stock": 145,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/tech-55/600/400"
+  },
+  {
+    "id": 56,
+    "name": "Tech Item 56",
+    "category": "tech",
+    "description": "Produto 56 da categoria Tech",
+    "price": 136.78,
+    "stock": 144,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/tech-56/600/400"
+  },
+  {
+    "id": 57,
+    "name": "Tech Item 57",
+    "category": "tech",
+    "description": "Produto 57 da categoria Tech",
+    "price": 138.51,
+    "stock": 143,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/tech-57/600/400"
+  },
+  {
+    "id": 58,
+    "name": "Tech Item 58",
+    "category": "tech",
+    "description": "Produto 58 da categoria Tech",
+    "price": 140.24,
+    "stock": 142,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/tech-58/600/400"
+  },
+  {
+    "id": 59,
+    "name": "Tech Item 59",
+    "category": "tech",
+    "description": "Produto 59 da categoria Tech",
+    "price": 141.97,
+    "stock": 141,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/tech-59/600/400"
+  },
+  {
+    "id": 60,
+    "name": "Tech Item 60",
+    "category": "tech",
+    "description": "Produto 60 da categoria Tech",
+    "price": 143.7,
+    "stock": 140,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/tech-60/600/400"
+  },
+  {
+    "id": 61,
+    "name": "Tech Item 61",
+    "category": "tech",
+    "description": "Produto 61 da categoria Tech",
+    "price": 145.43,
+    "stock": 139,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/tech-61/600/400"
+  },
+  {
+    "id": 62,
+    "name": "Tech Item 62",
+    "category": "tech",
+    "description": "Produto 62 da categoria Tech",
+    "price": 147.16,
+    "stock": 138,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/tech-62/600/400"
+  },
+  {
+    "id": 63,
+    "name": "Tech Item 63",
+    "category": "tech",
+    "description": "Produto 63 da categoria Tech",
+    "price": 148.89,
+    "stock": 137,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/tech-63/600/400"
+  },
+  {
+    "id": 64,
+    "name": "Tech Item 64",
+    "category": "tech",
+    "description": "Produto 64 da categoria Tech",
+    "price": 150.62,
+    "stock": 136,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/tech-64/600/400"
+  },
+  {
+    "id": 65,
+    "name": "Tech Item 65",
+    "category": "tech",
+    "description": "Produto 65 da categoria Tech",
+    "price": 152.35,
+    "stock": 135,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/tech-65/600/400"
+  },
+  {
+    "id": 66,
+    "name": "Tech Item 66",
+    "category": "tech",
+    "description": "Produto 66 da categoria Tech",
+    "price": 154.08,
+    "stock": 134,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/tech-66/600/400"
+  },
+  {
+    "id": 67,
+    "name": "Tech Item 67",
+    "category": "tech",
+    "description": "Produto 67 da categoria Tech",
+    "price": 155.81,
+    "stock": 133,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/tech-67/600/400"
+  },
+  {
+    "id": 68,
+    "name": "Tech Item 68",
+    "category": "tech",
+    "description": "Produto 68 da categoria Tech",
+    "price": 157.54,
+    "stock": 132,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/tech-68/600/400"
+  },
+  {
+    "id": 69,
+    "name": "Tech Item 69",
+    "category": "tech",
+    "description": "Produto 69 da categoria Tech",
+    "price": 159.27,
+    "stock": 131,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/tech-69/600/400"
+  },
+  {
+    "id": 70,
+    "name": "Tech Item 70",
+    "category": "tech",
+    "description": "Produto 70 da categoria Tech",
+    "price": 161,
+    "stock": 130,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/tech-70/600/400"
+  },
+  {
+    "id": 71,
+    "name": "Tech Item 71",
+    "category": "tech",
+    "description": "Produto 71 da categoria Tech",
+    "price": 162.73,
+    "stock": 129,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/tech-71/600/400"
+  },
+  {
+    "id": 72,
+    "name": "Tech Item 72",
+    "category": "tech",
+    "description": "Produto 72 da categoria Tech",
+    "price": 164.46,
+    "stock": 128,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/tech-72/600/400"
+  },
+  {
+    "id": 73,
+    "name": "Tech Item 73",
+    "category": "tech",
+    "description": "Produto 73 da categoria Tech",
+    "price": 166.19,
+    "stock": 127,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/tech-73/600/400"
+  },
+  {
+    "id": 74,
+    "name": "Tech Item 74",
+    "category": "tech",
+    "description": "Produto 74 da categoria Tech",
+    "price": 167.92,
+    "stock": 126,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/tech-74/600/400"
+  },
+  {
+    "id": 75,
+    "name": "Tech Item 75",
+    "category": "tech",
+    "description": "Produto 75 da categoria Tech",
+    "price": 169.65,
+    "stock": 200,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/tech-75/600/400"
+  },
+  {
+    "id": 76,
+    "name": "Tech Item 76",
+    "category": "tech",
+    "description": "Produto 76 da categoria Tech",
+    "price": 171.38,
+    "stock": 199,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/tech-76/600/400"
+  },
+  {
+    "id": 77,
+    "name": "Tech Item 77",
+    "category": "tech",
+    "description": "Produto 77 da categoria Tech",
+    "price": 173.11,
+    "stock": 198,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/tech-77/600/400"
+  },
+  {
+    "id": 78,
+    "name": "Tech Item 78",
+    "category": "tech",
+    "description": "Produto 78 da categoria Tech",
+    "price": 174.84,
+    "stock": 197,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/tech-78/600/400"
+  },
+  {
+    "id": 79,
+    "name": "Tech Item 79",
+    "category": "tech",
+    "description": "Produto 79 da categoria Tech",
+    "price": 176.57,
+    "stock": 196,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/tech-79/600/400"
+  },
+  {
+    "id": 80,
+    "name": "Tech Item 80",
+    "category": "tech",
+    "description": "Produto 80 da categoria Tech",
+    "price": 178.3,
+    "stock": 195,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/tech-80/600/400"
+  },
+  {
+    "id": 81,
+    "name": "Tech Item 81",
+    "category": "tech",
+    "description": "Produto 81 da categoria Tech",
+    "price": 180.03,
+    "stock": 194,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/tech-81/600/400"
+  },
+  {
+    "id": 82,
+    "name": "Tech Item 82",
+    "category": "tech",
+    "description": "Produto 82 da categoria Tech",
+    "price": 181.76,
+    "stock": 193,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/tech-82/600/400"
+  },
+  {
+    "id": 83,
+    "name": "Tech Item 83",
+    "category": "tech",
+    "description": "Produto 83 da categoria Tech",
+    "price": 183.49,
+    "stock": 192,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/tech-83/600/400"
+  },
+  {
+    "id": 84,
+    "name": "Tech Item 84",
+    "category": "tech",
+    "description": "Produto 84 da categoria Tech",
+    "price": 185.22,
+    "stock": 191,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/tech-84/600/400"
+  },
+  {
+    "id": 85,
+    "name": "Tech Item 85",
+    "category": "tech",
+    "description": "Produto 85 da categoria Tech",
+    "price": 186.95,
+    "stock": 190,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/tech-85/600/400"
+  },
+  {
+    "id": 86,
+    "name": "Tech Item 86",
+    "category": "tech",
+    "description": "Produto 86 da categoria Tech",
+    "price": 188.68,
+    "stock": 189,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/tech-86/600/400"
+  },
+  {
+    "id": 87,
+    "name": "Tech Item 87",
+    "category": "tech",
+    "description": "Produto 87 da categoria Tech",
+    "price": 190.41,
+    "stock": 188,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/tech-87/600/400"
+  },
+  {
+    "id": 88,
+    "name": "Tech Item 88",
+    "category": "tech",
+    "description": "Produto 88 da categoria Tech",
+    "price": 192.14,
+    "stock": 187,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/tech-88/600/400"
+  },
+  {
+    "id": 89,
+    "name": "Tech Item 89",
+    "category": "tech",
+    "description": "Produto 89 da categoria Tech",
+    "price": 193.87,
+    "stock": 186,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/tech-89/600/400"
+  },
+  {
+    "id": 90,
+    "name": "Tech Item 90",
+    "category": "tech",
+    "description": "Produto 90 da categoria Tech",
+    "price": 195.6,
+    "stock": 185,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/tech-90/600/400"
+  },
+  {
+    "id": 91,
+    "name": "Tech Item 91",
+    "category": "tech",
+    "description": "Produto 91 da categoria Tech",
+    "price": 197.33,
+    "stock": 184,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/tech-91/600/400"
+  },
+  {
+    "id": 92,
+    "name": "Tech Item 92",
+    "category": "tech",
+    "description": "Produto 92 da categoria Tech",
+    "price": 199.06,
+    "stock": 183,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/tech-92/600/400"
+  },
+  {
+    "id": 93,
+    "name": "Tech Item 93",
+    "category": "tech",
+    "description": "Produto 93 da categoria Tech",
+    "price": 200.79,
+    "stock": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/tech-93/600/400"
+  },
+  {
+    "id": 94,
+    "name": "Tech Item 94",
+    "category": "tech",
+    "description": "Produto 94 da categoria Tech",
+    "price": 202.52,
+    "stock": 181,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/tech-94/600/400"
+  },
+  {
+    "id": 95,
+    "name": "Tech Item 95",
+    "category": "tech",
+    "description": "Produto 95 da categoria Tech",
+    "price": 204.25,
+    "stock": 180,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/tech-95/600/400"
+  },
+  {
+    "id": 96,
+    "name": "Tech Item 96",
+    "category": "tech",
+    "description": "Produto 96 da categoria Tech",
+    "price": 205.98,
+    "stock": 179,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/tech-96/600/400"
+  },
+  {
+    "id": 97,
+    "name": "Tech Item 97",
+    "category": "tech",
+    "description": "Produto 97 da categoria Tech",
+    "price": 207.71,
+    "stock": 178,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/tech-97/600/400"
+  },
+  {
+    "id": 98,
+    "name": "Tech Item 98",
+    "category": "tech",
+    "description": "Produto 98 da categoria Tech",
+    "price": 209.44,
+    "stock": 177,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/tech-98/600/400"
+  },
+  {
+    "id": 99,
+    "name": "Tech Item 99",
+    "category": "tech",
+    "description": "Produto 99 da categoria Tech",
+    "price": 211.17,
+    "stock": 176,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/tech-99/600/400"
+  },
+  {
+    "id": 100,
+    "name": "Tech Item 100",
+    "category": "tech",
+    "description": "Produto 100 da categoria Tech",
+    "price": 212.9,
+    "stock": 175,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/tech-100/600/400"
+  }
+]

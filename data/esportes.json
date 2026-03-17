@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "name": "Esportes Item 1",
+    "category": "esportes",
+    "description": "Produto 1 da categoria Esportes",
+    "price": 41.63,
+    "stock": 199,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-1/600/400"
+  },
+  {
+    "id": 2,
+    "name": "Esportes Item 2",
+    "category": "esportes",
+    "description": "Produto 2 da categoria Esportes",
+    "price": 43.36,
+    "stock": 198,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-2/600/400"
+  },
+  {
+    "id": 3,
+    "name": "Esportes Item 3",
+    "category": "esportes",
+    "description": "Produto 3 da categoria Esportes",
+    "price": 45.09,
+    "stock": 197,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-3/600/400"
+  },
+  {
+    "id": 4,
+    "name": "Esportes Item 4",
+    "category": "esportes",
+    "description": "Produto 4 da categoria Esportes",
+    "price": 46.82,
+    "stock": 196,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-4/600/400"
+  },
+  {
+    "id": 5,
+    "name": "Esportes Item 5",
+    "category": "esportes",
+    "description": "Produto 5 da categoria Esportes",
+    "price": 48.55,
+    "stock": 195,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-5/600/400"
+  },
+  {
+    "id": 6,
+    "name": "Esportes Item 6",
+    "category": "esportes",
+    "description": "Produto 6 da categoria Esportes",
+    "price": 50.28,
+    "stock": 194,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-6/600/400"
+  },
+  {
+    "id": 7,
+    "name": "Esportes Item 7",
+    "category": "esportes",
+    "description": "Produto 7 da categoria Esportes",
+    "price": 52.01,
+    "stock": 193,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-7/600/400"
+  },
+  {
+    "id": 8,
+    "name": "Esportes Item 8",
+    "category": "esportes",
+    "description": "Produto 8 da categoria Esportes",
+    "price": 53.74,
+    "stock": 192,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-8/600/400"
+  },
+  {
+    "id": 9,
+    "name": "Esportes Item 9",
+    "category": "esportes",
+    "description": "Produto 9 da categoria Esportes",
+    "price": 55.47,
+    "stock": 191,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-9/600/400"
+  },
+  {
+    "id": 10,
+    "name": "Esportes Item 10",
+    "category": "esportes",
+    "description": "Produto 10 da categoria Esportes",
+    "price": 57.2,
+    "stock": 190,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/esportes-10/600/400"
+  },
+  {
+    "id": 11,
+    "name": "Esportes Item 11",
+    "category": "esportes",
+    "description": "Produto 11 da categoria Esportes",
+    "price": 58.93,
+    "stock": 189,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-11/600/400"
+  },
+  {
+    "id": 12,
+    "name": "Esportes Item 12",
+    "category": "esportes",
+    "description": "Produto 12 da categoria Esportes",
+    "price": 60.66,
+    "stock": 188,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-12/600/400"
+  },
+  {
+    "id": 13,
+    "name": "Esportes Item 13",
+    "category": "esportes",
+    "description": "Produto 13 da categoria Esportes",
+    "price": 62.39,
+    "stock": 187,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-13/600/400"
+  },
+  {
+    "id": 14,
+    "name": "Esportes Item 14",
+    "category": "esportes",
+    "description": "Produto 14 da categoria Esportes",
+    "price": 64.12,
+    "stock": 186,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-14/600/400"
+  },
+  {
+    "id": 15,
+    "name": "Esportes Item 15",
+    "category": "esportes",
+    "description": "Produto 15 da categoria Esportes",
+    "price": 65.85,
+    "stock": 185,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-15/600/400"
+  },
+  {
+    "id": 16,
+    "name": "Esportes Item 16",
+    "category": "esportes",
+    "description": "Produto 16 da categoria Esportes",
+    "price": 67.58,
+    "stock": 184,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-16/600/400"
+  },
+  {
+    "id": 17,
+    "name": "Esportes Item 17",
+    "category": "esportes",
+    "description": "Produto 17 da categoria Esportes",
+    "price": 69.31,
+    "stock": 183,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-17/600/400"
+  },
+  {
+    "id": 18,
+    "name": "Esportes Item 18",
+    "category": "esportes",
+    "description": "Produto 18 da categoria Esportes",
+    "price": 71.04,
+    "stock": 182,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-18/600/400"
+  },
+  {
+    "id": 19,
+    "name": "Esportes Item 19",
+    "category": "esportes",
+    "description": "Produto 19 da categoria Esportes",
+    "price": 72.77,
+    "stock": 181,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-19/600/400"
+  },
+  {
+    "id": 20,
+    "name": "Esportes Item 20",
+    "category": "esportes",
+    "description": "Produto 20 da categoria Esportes",
+    "price": 74.5,
+    "stock": 180,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/esportes-20/600/400"
+  },
+  {
+    "id": 21,
+    "name": "Esportes Item 21",
+    "category": "esportes",
+    "description": "Produto 21 da categoria Esportes",
+    "price": 76.23,
+    "stock": 179,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-21/600/400"
+  },
+  {
+    "id": 22,
+    "name": "Esportes Item 22",
+    "category": "esportes",
+    "description": "Produto 22 da categoria Esportes",
+    "price": 77.96,
+    "stock": 178,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-22/600/400"
+  },
+  {
+    "id": 23,
+    "name": "Esportes Item 23",
+    "category": "esportes",
+    "description": "Produto 23 da categoria Esportes",
+    "price": 79.69,
+    "stock": 177,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-23/600/400"
+  },
+  {
+    "id": 24,
+    "name": "Esportes Item 24",
+    "category": "esportes",
+    "description": "Produto 24 da categoria Esportes",
+    "price": 81.42,
+    "stock": 176,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-24/600/400"
+  },
+  {
+    "id": 25,
+    "name": "Esportes Item 25",
+    "category": "esportes",
+    "description": "Produto 25 da categoria Esportes",
+    "price": 83.15,
+    "stock": 175,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-25/600/400"
+  },
+  {
+    "id": 26,
+    "name": "Esportes Item 26",
+    "category": "esportes",
+    "description": "Produto 26 da categoria Esportes",
+    "price": 84.88,
+    "stock": 174,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-26/600/400"
+  },
+  {
+    "id": 27,
+    "name": "Esportes Item 27",
+    "category": "esportes",
+    "description": "Produto 27 da categoria Esportes",
+    "price": 86.61,
+    "stock": 173,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-27/600/400"
+  },
+  {
+    "id": 28,
+    "name": "Esportes Item 28",
+    "category": "esportes",
+    "description": "Produto 28 da categoria Esportes",
+    "price": 88.34,
+    "stock": 172,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-28/600/400"
+  },
+  {
+    "id": 29,
+    "name": "Esportes Item 29",
+    "category": "esportes",
+    "description": "Produto 29 da categoria Esportes",
+    "price": 90.07,
+    "stock": 171,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-29/600/400"
+  },
+  {
+    "id": 30,
+    "name": "Esportes Item 30",
+    "category": "esportes",
+    "description": "Produto 30 da categoria Esportes",
+    "price": 91.8,
+    "stock": 170,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/esportes-30/600/400"
+  },
+  {
+    "id": 31,
+    "name": "Esportes Item 31",
+    "category": "esportes",
+    "description": "Produto 31 da categoria Esportes",
+    "price": 93.53,
+    "stock": 169,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-31/600/400"
+  },
+  {
+    "id": 32,
+    "name": "Esportes Item 32",
+    "category": "esportes",
+    "description": "Produto 32 da categoria Esportes",
+    "price": 95.26,
+    "stock": 168,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-32/600/400"
+  },
+  {
+    "id": 33,
+    "name": "Esportes Item 33",
+    "category": "esportes",
+    "description": "Produto 33 da categoria Esportes",
+    "price": 96.99,
+    "stock": 167,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-33/600/400"
+  },
+  {
+    "id": 34,
+    "name": "Esportes Item 34",
+    "category": "esportes",
+    "description": "Produto 34 da categoria Esportes",
+    "price": 98.72,
+    "stock": 166,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-34/600/400"
+  },
+  {
+    "id": 35,
+    "name": "Esportes Item 35",
+    "category": "esportes",
+    "description": "Produto 35 da categoria Esportes",
+    "price": 100.45,
+    "stock": 165,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-35/600/400"
+  },
+  {
+    "id": 36,
+    "name": "Esportes Item 36",
+    "category": "esportes",
+    "description": "Produto 36 da categoria Esportes",
+    "price": 102.18,
+    "stock": 164,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-36/600/400"
+  },
+  {
+    "id": 37,
+    "name": "Esportes Item 37",
+    "category": "esportes",
+    "description": "Produto 37 da categoria Esportes",
+    "price": 103.91,
+    "stock": 163,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-37/600/400"
+  },
+  {
+    "id": 38,
+    "name": "Esportes Item 38",
+    "category": "esportes",
+    "description": "Produto 38 da categoria Esportes",
+    "price": 105.64,
+    "stock": 162,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-38/600/400"
+  },
+  {
+    "id": 39,
+    "name": "Esportes Item 39",
+    "category": "esportes",
+    "description": "Produto 39 da categoria Esportes",
+    "price": 107.37,
+    "stock": 161,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-39/600/400"
+  },
+  {
+    "id": 40,
+    "name": "Esportes Item 40",
+    "category": "esportes",
+    "description": "Produto 40 da categoria Esportes",
+    "price": 109.1,
+    "stock": 160,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/esportes-40/600/400"
+  },
+  {
+    "id": 41,
+    "name": "Esportes Item 41",
+    "category": "esportes",
+    "description": "Produto 41 da categoria Esportes",
+    "price": 110.83,
+    "stock": 159,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-41/600/400"
+  },
+  {
+    "id": 42,
+    "name": "Esportes Item 42",
+    "category": "esportes",
+    "description": "Produto 42 da categoria Esportes",
+    "price": 112.56,
+    "stock": 158,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-42/600/400"
+  },
+  {
+    "id": 43,
+    "name": "Esportes Item 43",
+    "category": "esportes",
+    "description": "Produto 43 da categoria Esportes",
+    "price": 114.29,
+    "stock": 157,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-43/600/400"
+  },
+  {
+    "id": 44,
+    "name": "Esportes Item 44",
+    "category": "esportes",
+    "description": "Produto 44 da categoria Esportes",
+    "price": 116.02,
+    "stock": 156,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-44/600/400"
+  },
+  {
+    "id": 45,
+    "name": "Esportes Item 45",
+    "category": "esportes",
+    "description": "Produto 45 da categoria Esportes",
+    "price": 117.75,
+    "stock": 155,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-45/600/400"
+  },
+  {
+    "id": 46,
+    "name": "Esportes Item 46",
+    "category": "esportes",
+    "description": "Produto 46 da categoria Esportes",
+    "price": 119.48,
+    "stock": 154,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-46/600/400"
+  },
+  {
+    "id": 47,
+    "name": "Esportes Item 47",
+    "category": "esportes",
+    "description": "Produto 47 da categoria Esportes",
+    "price": 121.21,
+    "stock": 153,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-47/600/400"
+  },
+  {
+    "id": 48,
+    "name": "Esportes Item 48",
+    "category": "esportes",
+    "description": "Produto 48 da categoria Esportes",
+    "price": 122.94,
+    "stock": 152,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-48/600/400"
+  },
+  {
+    "id": 49,
+    "name": "Esportes Item 49",
+    "category": "esportes",
+    "description": "Produto 49 da categoria Esportes",
+    "price": 124.67,
+    "stock": 151,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-49/600/400"
+  },
+  {
+    "id": 50,
+    "name": "Esportes Item 50",
+    "category": "esportes",
+    "description": "Produto 50 da categoria Esportes",
+    "price": 126.4,
+    "stock": 150,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/esportes-50/600/400"
+  },
+  {
+    "id": 51,
+    "name": "Esportes Item 51",
+    "category": "esportes",
+    "description": "Produto 51 da categoria Esportes",
+    "price": 128.13,
+    "stock": 149,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-51/600/400"
+  },
+  {
+    "id": 52,
+    "name": "Esportes Item 52",
+    "category": "esportes",
+    "description": "Produto 52 da categoria Esportes",
+    "price": 129.86,
+    "stock": 148,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-52/600/400"
+  },
+  {
+    "id": 53,
+    "name": "Esportes Item 53",
+    "category": "esportes",
+    "description": "Produto 53 da categoria Esportes",
+    "price": 131.59,
+    "stock": 147,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-53/600/400"
+  },
+  {
+    "id": 54,
+    "name": "Esportes Item 54",
+    "category": "esportes",
+    "description": "Produto 54 da categoria Esportes",
+    "price": 133.32,
+    "stock": 146,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-54/600/400"
+  },
+  {
+    "id": 55,
+    "name": "Esportes Item 55",
+    "category": "esportes",
+    "description": "Produto 55 da categoria Esportes",
+    "price": 135.05,
+    "stock": 145,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-55/600/400"
+  },
+  {
+    "id": 56,
+    "name": "Esportes Item 56",
+    "category": "esportes",
+    "description": "Produto 56 da categoria Esportes",
+    "price": 136.78,
+    "stock": 144,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-56/600/400"
+  },
+  {
+    "id": 57,
+    "name": "Esportes Item 57",
+    "category": "esportes",
+    "description": "Produto 57 da categoria Esportes",
+    "price": 138.51,
+    "stock": 143,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-57/600/400"
+  },
+  {
+    "id": 58,
+    "name": "Esportes Item 58",
+    "category": "esportes",
+    "description": "Produto 58 da categoria Esportes",
+    "price": 140.24,
+    "stock": 142,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-58/600/400"
+  },
+  {
+    "id": 59,
+    "name": "Esportes Item 59",
+    "category": "esportes",
+    "description": "Produto 59 da categoria Esportes",
+    "price": 141.97,
+    "stock": 141,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-59/600/400"
+  },
+  {
+    "id": 60,
+    "name": "Esportes Item 60",
+    "category": "esportes",
+    "description": "Produto 60 da categoria Esportes",
+    "price": 143.7,
+    "stock": 140,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/esportes-60/600/400"
+  },
+  {
+    "id": 61,
+    "name": "Esportes Item 61",
+    "category": "esportes",
+    "description": "Produto 61 da categoria Esportes",
+    "price": 145.43,
+    "stock": 139,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-61/600/400"
+  },
+  {
+    "id": 62,
+    "name": "Esportes Item 62",
+    "category": "esportes",
+    "description": "Produto 62 da categoria Esportes",
+    "price": 147.16,
+    "stock": 138,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-62/600/400"
+  },
+  {
+    "id": 63,
+    "name": "Esportes Item 63",
+    "category": "esportes",
+    "description": "Produto 63 da categoria Esportes",
+    "price": 148.89,
+    "stock": 137,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-63/600/400"
+  },
+  {
+    "id": 64,
+    "name": "Esportes Item 64",
+    "category": "esportes",
+    "description": "Produto 64 da categoria Esportes",
+    "price": 150.62,
+    "stock": 136,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-64/600/400"
+  },
+  {
+    "id": 65,
+    "name": "Esportes Item 65",
+    "category": "esportes",
+    "description": "Produto 65 da categoria Esportes",
+    "price": 152.35,
+    "stock": 135,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-65/600/400"
+  },
+  {
+    "id": 66,
+    "name": "Esportes Item 66",
+    "category": "esportes",
+    "description": "Produto 66 da categoria Esportes",
+    "price": 154.08,
+    "stock": 134,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-66/600/400"
+  },
+  {
+    "id": 67,
+    "name": "Esportes Item 67",
+    "category": "esportes",
+    "description": "Produto 67 da categoria Esportes",
+    "price": 155.81,
+    "stock": 133,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-67/600/400"
+  },
+  {
+    "id": 68,
+    "name": "Esportes Item 68",
+    "category": "esportes",
+    "description": "Produto 68 da categoria Esportes",
+    "price": 157.54,
+    "stock": 132,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-68/600/400"
+  },
+  {
+    "id": 69,
+    "name": "Esportes Item 69",
+    "category": "esportes",
+    "description": "Produto 69 da categoria Esportes",
+    "price": 159.27,
+    "stock": 131,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-69/600/400"
+  },
+  {
+    "id": 70,
+    "name": "Esportes Item 70",
+    "category": "esportes",
+    "description": "Produto 70 da categoria Esportes",
+    "price": 161,
+    "stock": 130,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/esportes-70/600/400"
+  },
+  {
+    "id": 71,
+    "name": "Esportes Item 71",
+    "category": "esportes",
+    "description": "Produto 71 da categoria Esportes",
+    "price": 162.73,
+    "stock": 129,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-71/600/400"
+  },
+  {
+    "id": 72,
+    "name": "Esportes Item 72",
+    "category": "esportes",
+    "description": "Produto 72 da categoria Esportes",
+    "price": 164.46,
+    "stock": 128,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-72/600/400"
+  },
+  {
+    "id": 73,
+    "name": "Esportes Item 73",
+    "category": "esportes",
+    "description": "Produto 73 da categoria Esportes",
+    "price": 166.19,
+    "stock": 127,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-73/600/400"
+  },
+  {
+    "id": 74,
+    "name": "Esportes Item 74",
+    "category": "esportes",
+    "description": "Produto 74 da categoria Esportes",
+    "price": 167.92,
+    "stock": 126,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-74/600/400"
+  },
+  {
+    "id": 75,
+    "name": "Esportes Item 75",
+    "category": "esportes",
+    "description": "Produto 75 da categoria Esportes",
+    "price": 169.65,
+    "stock": 200,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-75/600/400"
+  },
+  {
+    "id": 76,
+    "name": "Esportes Item 76",
+    "category": "esportes",
+    "description": "Produto 76 da categoria Esportes",
+    "price": 171.38,
+    "stock": 199,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-76/600/400"
+  },
+  {
+    "id": 77,
+    "name": "Esportes Item 77",
+    "category": "esportes",
+    "description": "Produto 77 da categoria Esportes",
+    "price": 173.11,
+    "stock": 198,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-77/600/400"
+  },
+  {
+    "id": 78,
+    "name": "Esportes Item 78",
+    "category": "esportes",
+    "description": "Produto 78 da categoria Esportes",
+    "price": 174.84,
+    "stock": 197,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-78/600/400"
+  },
+  {
+    "id": 79,
+    "name": "Esportes Item 79",
+    "category": "esportes",
+    "description": "Produto 79 da categoria Esportes",
+    "price": 176.57,
+    "stock": 196,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-79/600/400"
+  },
+  {
+    "id": 80,
+    "name": "Esportes Item 80",
+    "category": "esportes",
+    "description": "Produto 80 da categoria Esportes",
+    "price": 178.3,
+    "stock": 195,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/esportes-80/600/400"
+  },
+  {
+    "id": 81,
+    "name": "Esportes Item 81",
+    "category": "esportes",
+    "description": "Produto 81 da categoria Esportes",
+    "price": 180.03,
+    "stock": 194,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-81/600/400"
+  },
+  {
+    "id": 82,
+    "name": "Esportes Item 82",
+    "category": "esportes",
+    "description": "Produto 82 da categoria Esportes",
+    "price": 181.76,
+    "stock": 193,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-82/600/400"
+  },
+  {
+    "id": 83,
+    "name": "Esportes Item 83",
+    "category": "esportes",
+    "description": "Produto 83 da categoria Esportes",
+    "price": 183.49,
+    "stock": 192,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-83/600/400"
+  },
+  {
+    "id": 84,
+    "name": "Esportes Item 84",
+    "category": "esportes",
+    "description": "Produto 84 da categoria Esportes",
+    "price": 185.22,
+    "stock": 191,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-84/600/400"
+  },
+  {
+    "id": 85,
+    "name": "Esportes Item 85",
+    "category": "esportes",
+    "description": "Produto 85 da categoria Esportes",
+    "price": 186.95,
+    "stock": 190,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-85/600/400"
+  },
+  {
+    "id": 86,
+    "name": "Esportes Item 86",
+    "category": "esportes",
+    "description": "Produto 86 da categoria Esportes",
+    "price": 188.68,
+    "stock": 189,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-86/600/400"
+  },
+  {
+    "id": 87,
+    "name": "Esportes Item 87",
+    "category": "esportes",
+    "description": "Produto 87 da categoria Esportes",
+    "price": 190.41,
+    "stock": 188,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-87/600/400"
+  },
+  {
+    "id": 88,
+    "name": "Esportes Item 88",
+    "category": "esportes",
+    "description": "Produto 88 da categoria Esportes",
+    "price": 192.14,
+    "stock": 187,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-88/600/400"
+  },
+  {
+    "id": 89,
+    "name": "Esportes Item 89",
+    "category": "esportes",
+    "description": "Produto 89 da categoria Esportes",
+    "price": 193.87,
+    "stock": 186,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-89/600/400"
+  },
+  {
+    "id": 90,
+    "name": "Esportes Item 90",
+    "category": "esportes",
+    "description": "Produto 90 da categoria Esportes",
+    "price": 195.6,
+    "stock": 185,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/esportes-90/600/400"
+  },
+  {
+    "id": 91,
+    "name": "Esportes Item 91",
+    "category": "esportes",
+    "description": "Produto 91 da categoria Esportes",
+    "price": 197.33,
+    "stock": 184,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/esportes-91/600/400"
+  },
+  {
+    "id": 92,
+    "name": "Esportes Item 92",
+    "category": "esportes",
+    "description": "Produto 92 da categoria Esportes",
+    "price": 199.06,
+    "stock": 183,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/esportes-92/600/400"
+  },
+  {
+    "id": 93,
+    "name": "Esportes Item 93",
+    "category": "esportes",
+    "description": "Produto 93 da categoria Esportes",
+    "price": 200.79,
+    "stock": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/esportes-93/600/400"
+  },
+  {
+    "id": 94,
+    "name": "Esportes Item 94",
+    "category": "esportes",
+    "description": "Produto 94 da categoria Esportes",
+    "price": 202.52,
+    "stock": 181,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/esportes-94/600/400"
+  },
+  {
+    "id": 95,
+    "name": "Esportes Item 95",
+    "category": "esportes",
+    "description": "Produto 95 da categoria Esportes",
+    "price": 204.25,
+    "stock": 180,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/esportes-95/600/400"
+  },
+  {
+    "id": 96,
+    "name": "Esportes Item 96",
+    "category": "esportes",
+    "description": "Produto 96 da categoria Esportes",
+    "price": 205.98,
+    "stock": 179,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/esportes-96/600/400"
+  },
+  {
+    "id": 97,
+    "name": "Esportes Item 97",
+    "category": "esportes",
+    "description": "Produto 97 da categoria Esportes",
+    "price": 207.71,
+    "stock": 178,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/esportes-97/600/400"
+  },
+  {
+    "id": 98,
+    "name": "Esportes Item 98",
+    "category": "esportes",
+    "description": "Produto 98 da categoria Esportes",
+    "price": 209.44,
+    "stock": 177,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/esportes-98/600/400"
+  },
+  {
+    "id": 99,
+    "name": "Esportes Item 99",
+    "category": "esportes",
+    "description": "Produto 99 da categoria Esportes",
+    "price": 211.17,
+    "stock": 176,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/esportes-99/600/400"
+  },
+  {
+    "id": 100,
+    "name": "Esportes Item 100",
+    "category": "esportes",
+    "description": "Produto 100 da categoria Esportes",
+    "price": 212.9,
+    "stock": 175,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/esportes-100/600/400"
+  }
+]

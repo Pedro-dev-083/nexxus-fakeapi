@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "name": "Users Item 1",
+    "category": "users",
+    "description": "Produto 1 da categoria Users",
+    "price": 41.63,
+    "stock": 199,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/users-1/600/400"
+  },
+  {
+    "id": 2,
+    "name": "Users Item 2",
+    "category": "users",
+    "description": "Produto 2 da categoria Users",
+    "price": 43.36,
+    "stock": 198,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/users-2/600/400"
+  },
+  {
+    "id": 3,
+    "name": "Users Item 3",
+    "category": "users",
+    "description": "Produto 3 da categoria Users",
+    "price": 45.09,
+    "stock": 197,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/users-3/600/400"
+  },
+  {
+    "id": 4,
+    "name": "Users Item 4",
+    "category": "users",
+    "description": "Produto 4 da categoria Users",
+    "price": 46.82,
+    "stock": 196,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/users-4/600/400"
+  },
+  {
+    "id": 5,
+    "name": "Users Item 5",
+    "category": "users",
+    "description": "Produto 5 da categoria Users",
+    "price": 48.55,
+    "stock": 195,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/users-5/600/400"
+  },
+  {
+    "id": 6,
+    "name": "Users Item 6",
+    "category": "users",
+    "description": "Produto 6 da categoria Users",
+    "price": 50.28,
+    "stock": 194,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/users-6/600/400"
+  },
+  {
+    "id": 7,
+    "name": "Users Item 7",
+    "category": "users",
+    "description": "Produto 7 da categoria Users",
+    "price": 52.01,
+    "stock": 193,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/users-7/600/400"
+  },
+  {
+    "id": 8,
+    "name": "Users Item 8",
+    "category": "users",
+    "description": "Produto 8 da categoria Users",
+    "price": 53.74,
+    "stock": 192,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/users-8/600/400"
+  },
+  {
+    "id": 9,
+    "name": "Users Item 9",
+    "category": "users",
+    "description": "Produto 9 da categoria Users",
+    "price": 55.47,
+    "stock": 191,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/users-9/600/400"
+  },
+  {
+    "id": 10,
+    "name": "Users Item 10",
+    "category": "users",
+    "description": "Produto 10 da categoria Users",
+    "price": 57.2,
+    "stock": 190,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/users-10/600/400"
+  },
+  {
+    "id": 11,
+    "name": "Users Item 11",
+    "category": "users",
+    "description": "Produto 11 da categoria Users",
+    "price": 58.93,
+    "stock": 189,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/users-11/600/400"
+  },
+  {
+    "id": 12,
+    "name": "Users Item 12",
+    "category": "users",
+    "description": "Produto 12 da categoria Users",
+    "price": 60.66,
+    "stock": 188,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/users-12/600/400"
+  },
+  {
+    "id": 13,
+    "name": "Users Item 13",
+    "category": "users",
+    "description": "Produto 13 da categoria Users",
+    "price": 62.39,
+    "stock": 187,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/users-13/600/400"
+  },
+  {
+    "id": 14,
+    "name": "Users Item 14",
+    "category": "users",
+    "description": "Produto 14 da categoria Users",
+    "price": 64.12,
+    "stock": 186,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/users-14/600/400"
+  },
+  {
+    "id": 15,
+    "name": "Users Item 15",
+    "category": "users",
+    "description": "Produto 15 da categoria Users",
+    "price": 65.85,
+    "stock": 185,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/users-15/600/400"
+  },
+  {
+    "id": 16,
+    "name": "Users Item 16",
+    "category": "users",
+    "description": "Produto 16 da categoria Users",
+    "price": 67.58,
+    "stock": 184,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/users-16/600/400"
+  },
+  {
+    "id": 17,
+    "name": "Users Item 17",
+    "category": "users",
+    "description": "Produto 17 da categoria Users",
+    "price": 69.31,
+    "stock": 183,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/users-17/600/400"
+  },
+  {
+    "id": 18,
+    "name": "Users Item 18",
+    "category": "users",
+    "description": "Produto 18 da categoria Users",
+    "price": 71.04,
+    "stock": 182,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/users-18/600/400"
+  },
+  {
+    "id": 19,
+    "name": "Users Item 19",
+    "category": "users",
+    "description": "Produto 19 da categoria Users",
+    "price": 72.77,
+    "stock": 181,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/users-19/600/400"
+  },
+  {
+    "id": 20,
+    "name": "Users Item 20",
+    "category": "users",
+    "description": "Produto 20 da categoria Users",
+    "price": 74.5,
+    "stock": 180,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/users-20/600/400"
+  },
+  {
+    "id": 21,
+    "name": "Users Item 21",
+    "category": "users",
+    "description": "Produto 21 da categoria Users",
+    "price": 76.23,
+    "stock": 179,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/users-21/600/400"
+  },
+  {
+    "id": 22,
+    "name": "Users Item 22",
+    "category": "users",
+    "description": "Produto 22 da categoria Users",
+    "price": 77.96,
+    "stock": 178,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/users-22/600/400"
+  },
+  {
+    "id": 23,
+    "name": "Users Item 23",
+    "category": "users",
+    "description": "Produto 23 da categoria Users",
+    "price": 79.69,
+    "stock": 177,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/users-23/600/400"
+  },
+  {
+    "id": 24,
+    "name": "Users Item 24",
+    "category": "users",
+    "description": "Produto 24 da categoria Users",
+    "price": 81.42,
+    "stock": 176,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/users-24/600/400"
+  },
+  {
+    "id": 25,
+    "name": "Users Item 25",
+    "category": "users",
+    "description": "Produto 25 da categoria Users",
+    "price": 83.15,
+    "stock": 175,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/users-25/600/400"
+  },
+  {
+    "id": 26,
+    "name": "Users Item 26",
+    "category": "users",
+    "description": "Produto 26 da categoria Users",
+    "price": 84.88,
+    "stock": 174,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/users-26/600/400"
+  },
+  {
+    "id": 27,
+    "name": "Users Item 27",
+    "category": "users",
+    "description": "Produto 27 da categoria Users",
+    "price": 86.61,
+    "stock": 173,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/users-27/600/400"
+  },
+  {
+    "id": 28,
+    "name": "Users Item 28",
+    "category": "users",
+    "description": "Produto 28 da categoria Users",
+    "price": 88.34,
+    "stock": 172,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/users-28/600/400"
+  },
+  {
+    "id": 29,
+    "name": "Users Item 29",
+    "category": "users",
+    "description": "Produto 29 da categoria Users",
+    "price": 90.07,
+    "stock": 171,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/users-29/600/400"
+  },
+  {
+    "id": 30,
+    "name": "Users Item 30",
+    "category": "users",
+    "description": "Produto 30 da categoria Users",
+    "price": 91.8,
+    "stock": 170,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/users-30/600/400"
+  },
+  {
+    "id": 31,
+    "name": "Users Item 31",
+    "category": "users",
+    "description": "Produto 31 da categoria Users",
+    "price": 93.53,
+    "stock": 169,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/users-31/600/400"
+  },
+  {
+    "id": 32,
+    "name": "Users Item 32",
+    "category": "users",
+    "description": "Produto 32 da categoria Users",
+    "price": 95.26,
+    "stock": 168,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/users-32/600/400"
+  },
+  {
+    "id": 33,
+    "name": "Users Item 33",
+    "category": "users",
+    "description": "Produto 33 da categoria Users",
+    "price": 96.99,
+    "stock": 167,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/users-33/600/400"
+  },
+  {
+    "id": 34,
+    "name": "Users Item 34",
+    "category": "users",
+    "description": "Produto 34 da categoria Users",
+    "price": 98.72,
+    "stock": 166,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/users-34/600/400"
+  },
+  {
+    "id": 35,
+    "name": "Users Item 35",
+    "category": "users",
+    "description": "Produto 35 da categoria Users",
+    "price": 100.45,
+    "stock": 165,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/users-35/600/400"
+  },
+  {
+    "id": 36,
+    "name": "Users Item 36",
+    "category": "users",
+    "description": "Produto 36 da categoria Users",
+    "price": 102.18,
+    "stock": 164,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/users-36/600/400"
+  },
+  {
+    "id": 37,
+    "name": "Users Item 37",
+    "category": "users",
+    "description": "Produto 37 da categoria Users",
+    "price": 103.91,
+    "stock": 163,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/users-37/600/400"
+  },
+  {
+    "id": 38,
+    "name": "Users Item 38",
+    "category": "users",
+    "description": "Produto 38 da categoria Users",
+    "price": 105.64,
+    "stock": 162,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/users-38/600/400"
+  },
+  {
+    "id": 39,
+    "name": "Users Item 39",
+    "category": "users",
+    "description": "Produto 39 da categoria Users",
+    "price": 107.37,
+    "stock": 161,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/users-39/600/400"
+  },
+  {
+    "id": 40,
+    "name": "Users Item 40",
+    "category": "users",
+    "description": "Produto 40 da categoria Users",
+    "price": 109.1,
+    "stock": 160,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/users-40/600/400"
+  },
+  {
+    "id": 41,
+    "name": "Users Item 41",
+    "category": "users",
+    "description": "Produto 41 da categoria Users",
+    "price": 110.83,
+    "stock": 159,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/users-41/600/400"
+  },
+  {
+    "id": 42,
+    "name": "Users Item 42",
+    "category": "users",
+    "description": "Produto 42 da categoria Users",
+    "price": 112.56,
+    "stock": 158,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/users-42/600/400"
+  },
+  {
+    "id": 43,
+    "name": "Users Item 43",
+    "category": "users",
+    "description": "Produto 43 da categoria Users",
+    "price": 114.29,
+    "stock": 157,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/users-43/600/400"
+  },
+  {
+    "id": 44,
+    "name": "Users Item 44",
+    "category": "users",
+    "description": "Produto 44 da categoria Users",
+    "price": 116.02,
+    "stock": 156,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/users-44/600/400"
+  },
+  {
+    "id": 45,
+    "name": "Users Item 45",
+    "category": "users",
+    "description": "Produto 45 da categoria Users",
+    "price": 117.75,
+    "stock": 155,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/users-45/600/400"
+  },
+  {
+    "id": 46,
+    "name": "Users Item 46",
+    "category": "users",
+    "description": "Produto 46 da categoria Users",
+    "price": 119.48,
+    "stock": 154,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/users-46/600/400"
+  },
+  {
+    "id": 47,
+    "name": "Users Item 47",
+    "category": "users",
+    "description": "Produto 47 da categoria Users",
+    "price": 121.21,
+    "stock": 153,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/users-47/600/400"
+  },
+  {
+    "id": 48,
+    "name": "Users Item 48",
+    "category": "users",
+    "description": "Produto 48 da categoria Users",
+    "price": 122.94,
+    "stock": 152,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/users-48/600/400"
+  },
+  {
+    "id": 49,
+    "name": "Users Item 49",
+    "category": "users",
+    "description": "Produto 49 da categoria Users",
+    "price": 124.67,
+    "stock": 151,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/users-49/600/400"
+  },
+  {
+    "id": 50,
+    "name": "Users Item 50",
+    "category": "users",
+    "description": "Produto 50 da categoria Users",
+    "price": 126.4,
+    "stock": 150,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/users-50/600/400"
+  },
+  {
+    "id": 51,
+    "name": "Users Item 51",
+    "category": "users",
+    "description": "Produto 51 da categoria Users",
+    "price": 128.13,
+    "stock": 149,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/users-51/600/400"
+  },
+  {
+    "id": 52,
+    "name": "Users Item 52",
+    "category": "users",
+    "description": "Produto 52 da categoria Users",
+    "price": 129.86,
+    "stock": 148,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/users-52/600/400"
+  },
+  {
+    "id": 53,
+    "name": "Users Item 53",
+    "category": "users",
+    "description": "Produto 53 da categoria Users",
+    "price": 131.59,
+    "stock": 147,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/users-53/600/400"
+  },
+  {
+    "id": 54,
+    "name": "Users Item 54",
+    "category": "users",
+    "description": "Produto 54 da categoria Users",
+    "price": 133.32,
+    "stock": 146,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/users-54/600/400"
+  },
+  {
+    "id": 55,
+    "name": "Users Item 55",
+    "category": "users",
+    "description": "Produto 55 da categoria Users",
+    "price": 135.05,
+    "stock": 145,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/users-55/600/400"
+  },
+  {
+    "id": 56,
+    "name": "Users Item 56",
+    "category": "users",
+    "description": "Produto 56 da categoria Users",
+    "price": 136.78,
+    "stock": 144,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/users-56/600/400"
+  },
+  {
+    "id": 57,
+    "name": "Users Item 57",
+    "category": "users",
+    "description": "Produto 57 da categoria Users",
+    "price": 138.51,
+    "stock": 143,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/users-57/600/400"
+  },
+  {
+    "id": 58,
+    "name": "Users Item 58",
+    "category": "users",
+    "description": "Produto 58 da categoria Users",
+    "price": 140.24,
+    "stock": 142,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/users-58/600/400"
+  },
+  {
+    "id": 59,
+    "name": "Users Item 59",
+    "category": "users",
+    "description": "Produto 59 da categoria Users",
+    "price": 141.97,
+    "stock": 141,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/users-59/600/400"
+  },
+  {
+    "id": 60,
+    "name": "Users Item 60",
+    "category": "users",
+    "description": "Produto 60 da categoria Users",
+    "price": 143.7,
+    "stock": 140,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/users-60/600/400"
+  },
+  {
+    "id": 61,
+    "name": "Users Item 61",
+    "category": "users",
+    "description": "Produto 61 da categoria Users",
+    "price": 145.43,
+    "stock": 139,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/users-61/600/400"
+  },
+  {
+    "id": 62,
+    "name": "Users Item 62",
+    "category": "users",
+    "description": "Produto 62 da categoria Users",
+    "price": 147.16,
+    "stock": 138,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/users-62/600/400"
+  },
+  {
+    "id": 63,
+    "name": "Users Item 63",
+    "category": "users",
+    "description": "Produto 63 da categoria Users",
+    "price": 148.89,
+    "stock": 137,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/users-63/600/400"
+  },
+  {
+    "id": 64,
+    "name": "Users Item 64",
+    "category": "users",
+    "description": "Produto 64 da categoria Users",
+    "price": 150.62,
+    "stock": 136,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/users-64/600/400"
+  },
+  {
+    "id": 65,
+    "name": "Users Item 65",
+    "category": "users",
+    "description": "Produto 65 da categoria Users",
+    "price": 152.35,
+    "stock": 135,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/users-65/600/400"
+  },
+  {
+    "id": 66,
+    "name": "Users Item 66",
+    "category": "users",
+    "description": "Produto 66 da categoria Users",
+    "price": 154.08,
+    "stock": 134,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/users-66/600/400"
+  },
+  {
+    "id": 67,
+    "name": "Users Item 67",
+    "category": "users",
+    "description": "Produto 67 da categoria Users",
+    "price": 155.81,
+    "stock": 133,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/users-67/600/400"
+  },
+  {
+    "id": 68,
+    "name": "Users Item 68",
+    "category": "users",
+    "description": "Produto 68 da categoria Users",
+    "price": 157.54,
+    "stock": 132,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/users-68/600/400"
+  },
+  {
+    "id": 69,
+    "name": "Users Item 69",
+    "category": "users",
+    "description": "Produto 69 da categoria Users",
+    "price": 159.27,
+    "stock": 131,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/users-69/600/400"
+  },
+  {
+    "id": 70,
+    "name": "Users Item 70",
+    "category": "users",
+    "description": "Produto 70 da categoria Users",
+    "price": 161,
+    "stock": 130,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/users-70/600/400"
+  },
+  {
+    "id": 71,
+    "name": "Users Item 71",
+    "category": "users",
+    "description": "Produto 71 da categoria Users",
+    "price": 162.73,
+    "stock": 129,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/users-71/600/400"
+  },
+  {
+    "id": 72,
+    "name": "Users Item 72",
+    "category": "users",
+    "description": "Produto 72 da categoria Users",
+    "price": 164.46,
+    "stock": 128,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/users-72/600/400"
+  },
+  {
+    "id": 73,
+    "name": "Users Item 73",
+    "category": "users",
+    "description": "Produto 73 da categoria Users",
+    "price": 166.19,
+    "stock": 127,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/users-73/600/400"
+  },
+  {
+    "id": 74,
+    "name": "Users Item 74",
+    "category": "users",
+    "description": "Produto 74 da categoria Users",
+    "price": 167.92,
+    "stock": 126,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/users-74/600/400"
+  },
+  {
+    "id": 75,
+    "name": "Users Item 75",
+    "category": "users",
+    "description": "Produto 75 da categoria Users",
+    "price": 169.65,
+    "stock": 200,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/users-75/600/400"
+  },
+  {
+    "id": 76,
+    "name": "Users Item 76",
+    "category": "users",
+    "description": "Produto 76 da categoria Users",
+    "price": 171.38,
+    "stock": 199,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/users-76/600/400"
+  },
+  {
+    "id": 77,
+    "name": "Users Item 77",
+    "category": "users",
+    "description": "Produto 77 da categoria Users",
+    "price": 173.11,
+    "stock": 198,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/users-77/600/400"
+  },
+  {
+    "id": 78,
+    "name": "Users Item 78",
+    "category": "users",
+    "description": "Produto 78 da categoria Users",
+    "price": 174.84,
+    "stock": 197,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/users-78/600/400"
+  },
+  {
+    "id": 79,
+    "name": "Users Item 79",
+    "category": "users",
+    "description": "Produto 79 da categoria Users",
+    "price": 176.57,
+    "stock": 196,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/users-79/600/400"
+  },
+  {
+    "id": 80,
+    "name": "Users Item 80",
+    "category": "users",
+    "description": "Produto 80 da categoria Users",
+    "price": 178.3,
+    "stock": 195,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/users-80/600/400"
+  },
+  {
+    "id": 81,
+    "name": "Users Item 81",
+    "category": "users",
+    "description": "Produto 81 da categoria Users",
+    "price": 180.03,
+    "stock": 194,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/users-81/600/400"
+  },
+  {
+    "id": 82,
+    "name": "Users Item 82",
+    "category": "users",
+    "description": "Produto 82 da categoria Users",
+    "price": 181.76,
+    "stock": 193,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/users-82/600/400"
+  },
+  {
+    "id": 83,
+    "name": "Users Item 83",
+    "category": "users",
+    "description": "Produto 83 da categoria Users",
+    "price": 183.49,
+    "stock": 192,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/users-83/600/400"
+  },
+  {
+    "id": 84,
+    "name": "Users Item 84",
+    "category": "users",
+    "description": "Produto 84 da categoria Users",
+    "price": 185.22,
+    "stock": 191,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/users-84/600/400"
+  },
+  {
+    "id": 85,
+    "name": "Users Item 85",
+    "category": "users",
+    "description": "Produto 85 da categoria Users",
+    "price": 186.95,
+    "stock": 190,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/users-85/600/400"
+  },
+  {
+    "id": 86,
+    "name": "Users Item 86",
+    "category": "users",
+    "description": "Produto 86 da categoria Users",
+    "price": 188.68,
+    "stock": 189,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/users-86/600/400"
+  },
+  {
+    "id": 87,
+    "name": "Users Item 87",
+    "category": "users",
+    "description": "Produto 87 da categoria Users",
+    "price": 190.41,
+    "stock": 188,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/users-87/600/400"
+  },
+  {
+    "id": 88,
+    "name": "Users Item 88",
+    "category": "users",
+    "description": "Produto 88 da categoria Users",
+    "price": 192.14,
+    "stock": 187,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/users-88/600/400"
+  },
+  {
+    "id": 89,
+    "name": "Users Item 89",
+    "category": "users",
+    "description": "Produto 89 da categoria Users",
+    "price": 193.87,
+    "stock": 186,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/users-89/600/400"
+  },
+  {
+    "id": 90,
+    "name": "Users Item 90",
+    "category": "users",
+    "description": "Produto 90 da categoria Users",
+    "price": 195.6,
+    "stock": 185,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/users-90/600/400"
+  },
+  {
+    "id": 91,
+    "name": "Users Item 91",
+    "category": "users",
+    "description": "Produto 91 da categoria Users",
+    "price": 197.33,
+    "stock": 184,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/users-91/600/400"
+  },
+  {
+    "id": 92,
+    "name": "Users Item 92",
+    "category": "users",
+    "description": "Produto 92 da categoria Users",
+    "price": 199.06,
+    "stock": 183,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/users-92/600/400"
+  },
+  {
+    "id": 93,
+    "name": "Users Item 93",
+    "category": "users",
+    "description": "Produto 93 da categoria Users",
+    "price": 200.79,
+    "stock": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/users-93/600/400"
+  },
+  {
+    "id": 94,
+    "name": "Users Item 94",
+    "category": "users",
+    "description": "Produto 94 da categoria Users",
+    "price": 202.52,
+    "stock": 181,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/users-94/600/400"
+  },
+  {
+    "id": 95,
+    "name": "Users Item 95",
+    "category": "users",
+    "description": "Produto 95 da categoria Users",
+    "price": 204.25,
+    "stock": 180,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/users-95/600/400"
+  },
+  {
+    "id": 96,
+    "name": "Users Item 96",
+    "category": "users",
+    "description": "Produto 96 da categoria Users",
+    "price": 205.98,
+    "stock": 179,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/users-96/600/400"
+  },
+  {
+    "id": 97,
+    "name": "Users Item 97",
+    "category": "users",
+    "description": "Produto 97 da categoria Users",
+    "price": 207.71,
+    "stock": 178,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/users-97/600/400"
+  },
+  {
+    "id": 98,
+    "name": "Users Item 98",
+    "category": "users",
+    "description": "Produto 98 da categoria Users",
+    "price": 209.44,
+    "stock": 177,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/users-98/600/400"
+  },
+  {
+    "id": 99,
+    "name": "Users Item 99",
+    "category": "users",
+    "description": "Produto 99 da categoria Users",
+    "price": 211.17,
+    "stock": 176,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/users-99/600/400"
+  },
+  {
+    "id": 100,
+    "name": "Users Item 100",
+    "category": "users",
+    "description": "Produto 100 da categoria Users",
+    "price": 212.9,
+    "stock": 175,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/users-100/600/400"
+  }
+]

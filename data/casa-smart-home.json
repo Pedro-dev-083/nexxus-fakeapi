@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "name": "Casa Smart Home Item 1",
+    "category": "casa-smart-home",
+    "description": "Produto 1 da categoria Casa Smart Home",
+    "price": 41.63,
+    "stock": 199,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-1/600/400"
+  },
+  {
+    "id": 2,
+    "name": "Casa Smart Home Item 2",
+    "category": "casa-smart-home",
+    "description": "Produto 2 da categoria Casa Smart Home",
+    "price": 43.36,
+    "stock": 198,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-2/600/400"
+  },
+  {
+    "id": 3,
+    "name": "Casa Smart Home Item 3",
+    "category": "casa-smart-home",
+    "description": "Produto 3 da categoria Casa Smart Home",
+    "price": 45.09,
+    "stock": 197,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-3/600/400"
+  },
+  {
+    "id": 4,
+    "name": "Casa Smart Home Item 4",
+    "category": "casa-smart-home",
+    "description": "Produto 4 da categoria Casa Smart Home",
+    "price": 46.82,
+    "stock": 196,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-4/600/400"
+  },
+  {
+    "id": 5,
+    "name": "Casa Smart Home Item 5",
+    "category": "casa-smart-home",
+    "description": "Produto 5 da categoria Casa Smart Home",
+    "price": 48.55,
+    "stock": 195,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-5/600/400"
+  },
+  {
+    "id": 6,
+    "name": "Casa Smart Home Item 6",
+    "category": "casa-smart-home",
+    "description": "Produto 6 da categoria Casa Smart Home",
+    "price": 50.28,
+    "stock": 194,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-6/600/400"
+  },
+  {
+    "id": 7,
+    "name": "Casa Smart Home Item 7",
+    "category": "casa-smart-home",
+    "description": "Produto 7 da categoria Casa Smart Home",
+    "price": 52.01,
+    "stock": 193,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-7/600/400"
+  },
+  {
+    "id": 8,
+    "name": "Casa Smart Home Item 8",
+    "category": "casa-smart-home",
+    "description": "Produto 8 da categoria Casa Smart Home",
+    "price": 53.74,
+    "stock": 192,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-8/600/400"
+  },
+  {
+    "id": 9,
+    "name": "Casa Smart Home Item 9",
+    "category": "casa-smart-home",
+    "description": "Produto 9 da categoria Casa Smart Home",
+    "price": 55.47,
+    "stock": 191,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-9/600/400"
+  },
+  {
+    "id": 10,
+    "name": "Casa Smart Home Item 10",
+    "category": "casa-smart-home",
+    "description": "Produto 10 da categoria Casa Smart Home",
+    "price": 57.2,
+    "stock": 190,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-10/600/400"
+  },
+  {
+    "id": 11,
+    "name": "Casa Smart Home Item 11",
+    "category": "casa-smart-home",
+    "description": "Produto 11 da categoria Casa Smart Home",
+    "price": 58.93,
+    "stock": 189,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-11/600/400"
+  },
+  {
+    "id": 12,
+    "name": "Casa Smart Home Item 12",
+    "category": "casa-smart-home",
+    "description": "Produto 12 da categoria Casa Smart Home",
+    "price": 60.66,
+    "stock": 188,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-12/600/400"
+  },
+  {
+    "id": 13,
+    "name": "Casa Smart Home Item 13",
+    "category": "casa-smart-home",
+    "description": "Produto 13 da categoria Casa Smart Home",
+    "price": 62.39,
+    "stock": 187,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-13/600/400"
+  },
+  {
+    "id": 14,
+    "name": "Casa Smart Home Item 14",
+    "category": "casa-smart-home",
+    "description": "Produto 14 da categoria Casa Smart Home",
+    "price": 64.12,
+    "stock": 186,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-14/600/400"
+  },
+  {
+    "id": 15,
+    "name": "Casa Smart Home Item 15",
+    "category": "casa-smart-home",
+    "description": "Produto 15 da categoria Casa Smart Home",
+    "price": 65.85,
+    "stock": 185,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-15/600/400"
+  },
+  {
+    "id": 16,
+    "name": "Casa Smart Home Item 16",
+    "category": "casa-smart-home",
+    "description": "Produto 16 da categoria Casa Smart Home",
+    "price": 67.58,
+    "stock": 184,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-16/600/400"
+  },
+  {
+    "id": 17,
+    "name": "Casa Smart Home Item 17",
+    "category": "casa-smart-home",
+    "description": "Produto 17 da categoria Casa Smart Home",
+    "price": 69.31,
+    "stock": 183,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-17/600/400"
+  },
+  {
+    "id": 18,
+    "name": "Casa Smart Home Item 18",
+    "category": "casa-smart-home",
+    "description": "Produto 18 da categoria Casa Smart Home",
+    "price": 71.04,
+    "stock": 182,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-18/600/400"
+  },
+  {
+    "id": 19,
+    "name": "Casa Smart Home Item 19",
+    "category": "casa-smart-home",
+    "description": "Produto 19 da categoria Casa Smart Home",
+    "price": 72.77,
+    "stock": 181,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-19/600/400"
+  },
+  {
+    "id": 20,
+    "name": "Casa Smart Home Item 20",
+    "category": "casa-smart-home",
+    "description": "Produto 20 da categoria Casa Smart Home",
+    "price": 74.5,
+    "stock": 180,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-20/600/400"
+  },
+  {
+    "id": 21,
+    "name": "Casa Smart Home Item 21",
+    "category": "casa-smart-home",
+    "description": "Produto 21 da categoria Casa Smart Home",
+    "price": 76.23,
+    "stock": 179,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-21/600/400"
+  },
+  {
+    "id": 22,
+    "name": "Casa Smart Home Item 22",
+    "category": "casa-smart-home",
+    "description": "Produto 22 da categoria Casa Smart Home",
+    "price": 77.96,
+    "stock": 178,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-22/600/400"
+  },
+  {
+    "id": 23,
+    "name": "Casa Smart Home Item 23",
+    "category": "casa-smart-home",
+    "description": "Produto 23 da categoria Casa Smart Home",
+    "price": 79.69,
+    "stock": 177,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-23/600/400"
+  },
+  {
+    "id": 24,
+    "name": "Casa Smart Home Item 24",
+    "category": "casa-smart-home",
+    "description": "Produto 24 da categoria Casa Smart Home",
+    "price": 81.42,
+    "stock": 176,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-24/600/400"
+  },
+  {
+    "id": 25,
+    "name": "Casa Smart Home Item 25",
+    "category": "casa-smart-home",
+    "description": "Produto 25 da categoria Casa Smart Home",
+    "price": 83.15,
+    "stock": 175,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-25/600/400"
+  },
+  {
+    "id": 26,
+    "name": "Casa Smart Home Item 26",
+    "category": "casa-smart-home",
+    "description": "Produto 26 da categoria Casa Smart Home",
+    "price": 84.88,
+    "stock": 174,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-26/600/400"
+  },
+  {
+    "id": 27,
+    "name": "Casa Smart Home Item 27",
+    "category": "casa-smart-home",
+    "description": "Produto 27 da categoria Casa Smart Home",
+    "price": 86.61,
+    "stock": 173,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-27/600/400"
+  },
+  {
+    "id": 28,
+    "name": "Casa Smart Home Item 28",
+    "category": "casa-smart-home",
+    "description": "Produto 28 da categoria Casa Smart Home",
+    "price": 88.34,
+    "stock": 172,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-28/600/400"
+  },
+  {
+    "id": 29,
+    "name": "Casa Smart Home Item 29",
+    "category": "casa-smart-home",
+    "description": "Produto 29 da categoria Casa Smart Home",
+    "price": 90.07,
+    "stock": 171,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-29/600/400"
+  },
+  {
+    "id": 30,
+    "name": "Casa Smart Home Item 30",
+    "category": "casa-smart-home",
+    "description": "Produto 30 da categoria Casa Smart Home",
+    "price": 91.8,
+    "stock": 170,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-30/600/400"
+  },
+  {
+    "id": 31,
+    "name": "Casa Smart Home Item 31",
+    "category": "casa-smart-home",
+    "description": "Produto 31 da categoria Casa Smart Home",
+    "price": 93.53,
+    "stock": 169,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-31/600/400"
+  },
+  {
+    "id": 32,
+    "name": "Casa Smart Home Item 32",
+    "category": "casa-smart-home",
+    "description": "Produto 32 da categoria Casa Smart Home",
+    "price": 95.26,
+    "stock": 168,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-32/600/400"
+  },
+  {
+    "id": 33,
+    "name": "Casa Smart Home Item 33",
+    "category": "casa-smart-home",
+    "description": "Produto 33 da categoria Casa Smart Home",
+    "price": 96.99,
+    "stock": 167,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-33/600/400"
+  },
+  {
+    "id": 34,
+    "name": "Casa Smart Home Item 34",
+    "category": "casa-smart-home",
+    "description": "Produto 34 da categoria Casa Smart Home",
+    "price": 98.72,
+    "stock": 166,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-34/600/400"
+  },
+  {
+    "id": 35,
+    "name": "Casa Smart Home Item 35",
+    "category": "casa-smart-home",
+    "description": "Produto 35 da categoria Casa Smart Home",
+    "price": 100.45,
+    "stock": 165,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-35/600/400"
+  },
+  {
+    "id": 36,
+    "name": "Casa Smart Home Item 36",
+    "category": "casa-smart-home",
+    "description": "Produto 36 da categoria Casa Smart Home",
+    "price": 102.18,
+    "stock": 164,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-36/600/400"
+  },
+  {
+    "id": 37,
+    "name": "Casa Smart Home Item 37",
+    "category": "casa-smart-home",
+    "description": "Produto 37 da categoria Casa Smart Home",
+    "price": 103.91,
+    "stock": 163,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-37/600/400"
+  },
+  {
+    "id": 38,
+    "name": "Casa Smart Home Item 38",
+    "category": "casa-smart-home",
+    "description": "Produto 38 da categoria Casa Smart Home",
+    "price": 105.64,
+    "stock": 162,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-38/600/400"
+  },
+  {
+    "id": 39,
+    "name": "Casa Smart Home Item 39",
+    "category": "casa-smart-home",
+    "description": "Produto 39 da categoria Casa Smart Home",
+    "price": 107.37,
+    "stock": 161,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-39/600/400"
+  },
+  {
+    "id": 40,
+    "name": "Casa Smart Home Item 40",
+    "category": "casa-smart-home",
+    "description": "Produto 40 da categoria Casa Smart Home",
+    "price": 109.1,
+    "stock": 160,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-40/600/400"
+  },
+  {
+    "id": 41,
+    "name": "Casa Smart Home Item 41",
+    "category": "casa-smart-home",
+    "description": "Produto 41 da categoria Casa Smart Home",
+    "price": 110.83,
+    "stock": 159,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-41/600/400"
+  },
+  {
+    "id": 42,
+    "name": "Casa Smart Home Item 42",
+    "category": "casa-smart-home",
+    "description": "Produto 42 da categoria Casa Smart Home",
+    "price": 112.56,
+    "stock": 158,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-42/600/400"
+  },
+  {
+    "id": 43,
+    "name": "Casa Smart Home Item 43",
+    "category": "casa-smart-home",
+    "description": "Produto 43 da categoria Casa Smart Home",
+    "price": 114.29,
+    "stock": 157,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-43/600/400"
+  },
+  {
+    "id": 44,
+    "name": "Casa Smart Home Item 44",
+    "category": "casa-smart-home",
+    "description": "Produto 44 da categoria Casa Smart Home",
+    "price": 116.02,
+    "stock": 156,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-44/600/400"
+  },
+  {
+    "id": 45,
+    "name": "Casa Smart Home Item 45",
+    "category": "casa-smart-home",
+    "description": "Produto 45 da categoria Casa Smart Home",
+    "price": 117.75,
+    "stock": 155,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-45/600/400"
+  },
+  {
+    "id": 46,
+    "name": "Casa Smart Home Item 46",
+    "category": "casa-smart-home",
+    "description": "Produto 46 da categoria Casa Smart Home",
+    "price": 119.48,
+    "stock": 154,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-46/600/400"
+  },
+  {
+    "id": 47,
+    "name": "Casa Smart Home Item 47",
+    "category": "casa-smart-home",
+    "description": "Produto 47 da categoria Casa Smart Home",
+    "price": 121.21,
+    "stock": 153,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-47/600/400"
+  },
+  {
+    "id": 48,
+    "name": "Casa Smart Home Item 48",
+    "category": "casa-smart-home",
+    "description": "Produto 48 da categoria Casa Smart Home",
+    "price": 122.94,
+    "stock": 152,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-48/600/400"
+  },
+  {
+    "id": 49,
+    "name": "Casa Smart Home Item 49",
+    "category": "casa-smart-home",
+    "description": "Produto 49 da categoria Casa Smart Home",
+    "price": 124.67,
+    "stock": 151,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-49/600/400"
+  },
+  {
+    "id": 50,
+    "name": "Casa Smart Home Item 50",
+    "category": "casa-smart-home",
+    "description": "Produto 50 da categoria Casa Smart Home",
+    "price": 126.4,
+    "stock": 150,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-50/600/400"
+  },
+  {
+    "id": 51,
+    "name": "Casa Smart Home Item 51",
+    "category": "casa-smart-home",
+    "description": "Produto 51 da categoria Casa Smart Home",
+    "price": 128.13,
+    "stock": 149,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-51/600/400"
+  },
+  {
+    "id": 52,
+    "name": "Casa Smart Home Item 52",
+    "category": "casa-smart-home",
+    "description": "Produto 52 da categoria Casa Smart Home",
+    "price": 129.86,
+    "stock": 148,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-52/600/400"
+  },
+  {
+    "id": 53,
+    "name": "Casa Smart Home Item 53",
+    "category": "casa-smart-home",
+    "description": "Produto 53 da categoria Casa Smart Home",
+    "price": 131.59,
+    "stock": 147,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-53/600/400"
+  },
+  {
+    "id": 54,
+    "name": "Casa Smart Home Item 54",
+    "category": "casa-smart-home",
+    "description": "Produto 54 da categoria Casa Smart Home",
+    "price": 133.32,
+    "stock": 146,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-54/600/400"
+  },
+  {
+    "id": 55,
+    "name": "Casa Smart Home Item 55",
+    "category": "casa-smart-home",
+    "description": "Produto 55 da categoria Casa Smart Home",
+    "price": 135.05,
+    "stock": 145,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-55/600/400"
+  },
+  {
+    "id": 56,
+    "name": "Casa Smart Home Item 56",
+    "category": "casa-smart-home",
+    "description": "Produto 56 da categoria Casa Smart Home",
+    "price": 136.78,
+    "stock": 144,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-56/600/400"
+  },
+  {
+    "id": 57,
+    "name": "Casa Smart Home Item 57",
+    "category": "casa-smart-home",
+    "description": "Produto 57 da categoria Casa Smart Home",
+    "price": 138.51,
+    "stock": 143,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-57/600/400"
+  },
+  {
+    "id": 58,
+    "name": "Casa Smart Home Item 58",
+    "category": "casa-smart-home",
+    "description": "Produto 58 da categoria Casa Smart Home",
+    "price": 140.24,
+    "stock": 142,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-58/600/400"
+  },
+  {
+    "id": 59,
+    "name": "Casa Smart Home Item 59",
+    "category": "casa-smart-home",
+    "description": "Produto 59 da categoria Casa Smart Home",
+    "price": 141.97,
+    "stock": 141,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-59/600/400"
+  },
+  {
+    "id": 60,
+    "name": "Casa Smart Home Item 60",
+    "category": "casa-smart-home",
+    "description": "Produto 60 da categoria Casa Smart Home",
+    "price": 143.7,
+    "stock": 140,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-60/600/400"
+  },
+  {
+    "id": 61,
+    "name": "Casa Smart Home Item 61",
+    "category": "casa-smart-home",
+    "description": "Produto 61 da categoria Casa Smart Home",
+    "price": 145.43,
+    "stock": 139,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-61/600/400"
+  },
+  {
+    "id": 62,
+    "name": "Casa Smart Home Item 62",
+    "category": "casa-smart-home",
+    "description": "Produto 62 da categoria Casa Smart Home",
+    "price": 147.16,
+    "stock": 138,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-62/600/400"
+  },
+  {
+    "id": 63,
+    "name": "Casa Smart Home Item 63",
+    "category": "casa-smart-home",
+    "description": "Produto 63 da categoria Casa Smart Home",
+    "price": 148.89,
+    "stock": 137,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-63/600/400"
+  },
+  {
+    "id": 64,
+    "name": "Casa Smart Home Item 64",
+    "category": "casa-smart-home",
+    "description": "Produto 64 da categoria Casa Smart Home",
+    "price": 150.62,
+    "stock": 136,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-64/600/400"
+  },
+  {
+    "id": 65,
+    "name": "Casa Smart Home Item 65",
+    "category": "casa-smart-home",
+    "description": "Produto 65 da categoria Casa Smart Home",
+    "price": 152.35,
+    "stock": 135,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-65/600/400"
+  },
+  {
+    "id": 66,
+    "name": "Casa Smart Home Item 66",
+    "category": "casa-smart-home",
+    "description": "Produto 66 da categoria Casa Smart Home",
+    "price": 154.08,
+    "stock": 134,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-66/600/400"
+  },
+  {
+    "id": 67,
+    "name": "Casa Smart Home Item 67",
+    "category": "casa-smart-home",
+    "description": "Produto 67 da categoria Casa Smart Home",
+    "price": 155.81,
+    "stock": 133,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-67/600/400"
+  },
+  {
+    "id": 68,
+    "name": "Casa Smart Home Item 68",
+    "category": "casa-smart-home",
+    "description": "Produto 68 da categoria Casa Smart Home",
+    "price": 157.54,
+    "stock": 132,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-68/600/400"
+  },
+  {
+    "id": 69,
+    "name": "Casa Smart Home Item 69",
+    "category": "casa-smart-home",
+    "description": "Produto 69 da categoria Casa Smart Home",
+    "price": 159.27,
+    "stock": 131,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-69/600/400"
+  },
+  {
+    "id": 70,
+    "name": "Casa Smart Home Item 70",
+    "category": "casa-smart-home",
+    "description": "Produto 70 da categoria Casa Smart Home",
+    "price": 161,
+    "stock": 130,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-70/600/400"
+  },
+  {
+    "id": 71,
+    "name": "Casa Smart Home Item 71",
+    "category": "casa-smart-home",
+    "description": "Produto 71 da categoria Casa Smart Home",
+    "price": 162.73,
+    "stock": 129,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-71/600/400"
+  },
+  {
+    "id": 72,
+    "name": "Casa Smart Home Item 72",
+    "category": "casa-smart-home",
+    "description": "Produto 72 da categoria Casa Smart Home",
+    "price": 164.46,
+    "stock": 128,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-72/600/400"
+  },
+  {
+    "id": 73,
+    "name": "Casa Smart Home Item 73",
+    "category": "casa-smart-home",
+    "description": "Produto 73 da categoria Casa Smart Home",
+    "price": 166.19,
+    "stock": 127,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-73/600/400"
+  },
+  {
+    "id": 74,
+    "name": "Casa Smart Home Item 74",
+    "category": "casa-smart-home",
+    "description": "Produto 74 da categoria Casa Smart Home",
+    "price": 167.92,
+    "stock": 126,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-74/600/400"
+  },
+  {
+    "id": 75,
+    "name": "Casa Smart Home Item 75",
+    "category": "casa-smart-home",
+    "description": "Produto 75 da categoria Casa Smart Home",
+    "price": 169.65,
+    "stock": 200,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-75/600/400"
+  },
+  {
+    "id": 76,
+    "name": "Casa Smart Home Item 76",
+    "category": "casa-smart-home",
+    "description": "Produto 76 da categoria Casa Smart Home",
+    "price": 171.38,
+    "stock": 199,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-76/600/400"
+  },
+  {
+    "id": 77,
+    "name": "Casa Smart Home Item 77",
+    "category": "casa-smart-home",
+    "description": "Produto 77 da categoria Casa Smart Home",
+    "price": 173.11,
+    "stock": 198,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-77/600/400"
+  },
+  {
+    "id": 78,
+    "name": "Casa Smart Home Item 78",
+    "category": "casa-smart-home",
+    "description": "Produto 78 da categoria Casa Smart Home",
+    "price": 174.84,
+    "stock": 197,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-78/600/400"
+  },
+  {
+    "id": 79,
+    "name": "Casa Smart Home Item 79",
+    "category": "casa-smart-home",
+    "description": "Produto 79 da categoria Casa Smart Home",
+    "price": 176.57,
+    "stock": 196,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-79/600/400"
+  },
+  {
+    "id": 80,
+    "name": "Casa Smart Home Item 80",
+    "category": "casa-smart-home",
+    "description": "Produto 80 da categoria Casa Smart Home",
+    "price": 178.3,
+    "stock": 195,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-80/600/400"
+  },
+  {
+    "id": 81,
+    "name": "Casa Smart Home Item 81",
+    "category": "casa-smart-home",
+    "description": "Produto 81 da categoria Casa Smart Home",
+    "price": 180.03,
+    "stock": 194,
+    "rating": 3.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-81/600/400"
+  },
+  {
+    "id": 82,
+    "name": "Casa Smart Home Item 82",
+    "category": "casa-smart-home",
+    "description": "Produto 82 da categoria Casa Smart Home",
+    "price": 181.76,
+    "stock": 193,
+    "rating": 3.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-82/600/400"
+  },
+  {
+    "id": 83,
+    "name": "Casa Smart Home Item 83",
+    "category": "casa-smart-home",
+    "description": "Produto 83 da categoria Casa Smart Home",
+    "price": 183.49,
+    "stock": 192,
+    "rating": 3.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-83/600/400"
+  },
+  {
+    "id": 84,
+    "name": "Casa Smart Home Item 84",
+    "category": "casa-smart-home",
+    "description": "Produto 84 da categoria Casa Smart Home",
+    "price": 185.22,
+    "stock": 191,
+    "rating": 3.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-84/600/400"
+  },
+  {
+    "id": 85,
+    "name": "Casa Smart Home Item 85",
+    "category": "casa-smart-home",
+    "description": "Produto 85 da categoria Casa Smart Home",
+    "price": 186.95,
+    "stock": 190,
+    "rating": 3.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-85/600/400"
+  },
+  {
+    "id": 86,
+    "name": "Casa Smart Home Item 86",
+    "category": "casa-smart-home",
+    "description": "Produto 86 da categoria Casa Smart Home",
+    "price": 188.68,
+    "stock": 189,
+    "rating": 3.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-86/600/400"
+  },
+  {
+    "id": 87,
+    "name": "Casa Smart Home Item 87",
+    "category": "casa-smart-home",
+    "description": "Produto 87 da categoria Casa Smart Home",
+    "price": 190.41,
+    "stock": 188,
+    "rating": 3.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-87/600/400"
+  },
+  {
+    "id": 88,
+    "name": "Casa Smart Home Item 88",
+    "category": "casa-smart-home",
+    "description": "Produto 88 da categoria Casa Smart Home",
+    "price": 192.14,
+    "stock": 187,
+    "rating": 3.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-88/600/400"
+  },
+  {
+    "id": 89,
+    "name": "Casa Smart Home Item 89",
+    "category": "casa-smart-home",
+    "description": "Produto 89 da categoria Casa Smart Home",
+    "price": 193.87,
+    "stock": 186,
+    "rating": 3.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-89/600/400"
+  },
+  {
+    "id": 90,
+    "name": "Casa Smart Home Item 90",
+    "category": "casa-smart-home",
+    "description": "Produto 90 da categoria Casa Smart Home",
+    "price": 195.6,
+    "stock": 185,
+    "rating": 4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-90/600/400"
+  },
+  {
+    "id": 91,
+    "name": "Casa Smart Home Item 91",
+    "category": "casa-smart-home",
+    "description": "Produto 91 da categoria Casa Smart Home",
+    "price": 197.33,
+    "stock": 184,
+    "rating": 4.1,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-91/600/400"
+  },
+  {
+    "id": 92,
+    "name": "Casa Smart Home Item 92",
+    "category": "casa-smart-home",
+    "description": "Produto 92 da categoria Casa Smart Home",
+    "price": 199.06,
+    "stock": 183,
+    "rating": 4.2,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-92/600/400"
+  },
+  {
+    "id": 93,
+    "name": "Casa Smart Home Item 93",
+    "category": "casa-smart-home",
+    "description": "Produto 93 da categoria Casa Smart Home",
+    "price": 200.79,
+    "stock": 182,
+    "rating": 4.3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-93/600/400"
+  },
+  {
+    "id": 94,
+    "name": "Casa Smart Home Item 94",
+    "category": "casa-smart-home",
+    "description": "Produto 94 da categoria Casa Smart Home",
+    "price": 202.52,
+    "stock": 181,
+    "rating": 4.4,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-94/600/400"
+  },
+  {
+    "id": 95,
+    "name": "Casa Smart Home Item 95",
+    "category": "casa-smart-home",
+    "description": "Produto 95 da categoria Casa Smart Home",
+    "price": 204.25,
+    "stock": 180,
+    "rating": 4.5,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-95/600/400"
+  },
+  {
+    "id": 96,
+    "name": "Casa Smart Home Item 96",
+    "category": "casa-smart-home",
+    "description": "Produto 96 da categoria Casa Smart Home",
+    "price": 205.98,
+    "stock": 179,
+    "rating": 4.6,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-96/600/400"
+  },
+  {
+    "id": 97,
+    "name": "Casa Smart Home Item 97",
+    "category": "casa-smart-home",
+    "description": "Produto 97 da categoria Casa Smart Home",
+    "price": 207.71,
+    "stock": 178,
+    "rating": 4.7,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-97/600/400"
+  },
+  {
+    "id": 98,
+    "name": "Casa Smart Home Item 98",
+    "category": "casa-smart-home",
+    "description": "Produto 98 da categoria Casa Smart Home",
+    "price": 209.44,
+    "stock": 177,
+    "rating": 4.8,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-98/600/400"
+  },
+  {
+    "id": 99,
+    "name": "Casa Smart Home Item 99",
+    "category": "casa-smart-home",
+    "description": "Produto 99 da categoria Casa Smart Home",
+    "price": 211.17,
+    "stock": 176,
+    "rating": 4.9,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-99/600/400"
+  },
+  {
+    "id": 100,
+    "name": "Casa Smart Home Item 100",
+    "category": "casa-smart-home",
+    "description": "Produto 100 da categoria Casa Smart Home",
+    "price": 212.9,
+    "stock": 175,
+    "rating": 3,
+    "imageUrl": "https://picsum.photos/seed/casa-smart-home-100/600/400"
+  }
+]
